@@ -18,7 +18,7 @@ jobs:
         # PHP non inclus dans le bundle standard CodeQL — couvert par PHPStan dans lint.yml
         language: [javascript-typescript]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v4
@@ -38,7 +38,7 @@ jobs:
     name: Gitleaks
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Analyse l'historique complet pour détecter les secrets dans les anciens commits
           fetch-depth: 0
