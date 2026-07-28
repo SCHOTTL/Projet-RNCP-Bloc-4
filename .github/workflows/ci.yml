@@ -6,6 +6,12 @@ on:
       - main
   pull_request:
 
+# Permissions requises par le job security (CodeQL SAST)
+permissions:
+  contents: read
+  security-events: write
+  actions: read
+
 jobs:
   security:
     uses: ./.github/workflows/security.yml
