@@ -1,0 +1,3 @@
+[allowlist]
+  description = "Known historical leak - APP_SECRET committed in .env.dev before file was gitignored. Secret has been rotated."
+  commits = ["7decbca2399be1b8fb993a325140e7df5fcd4343"]

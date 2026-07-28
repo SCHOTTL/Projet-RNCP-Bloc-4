@@ -1,0 +1,7 @@
+monolog:
+    handlers:
+        security:
+            type: stream
+            path: '%kernel.logs_dir%/security.log'
+            level: warning
+            channels: [security]

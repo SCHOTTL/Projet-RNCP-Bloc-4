@@ -1,0 +1,30 @@
+name: Deploy
+
+on:
+  workflow_call:
+
+jobs:
+  deploy_job:
+    name: Deploy to Server
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup SSH
+        run: |
+          eval $(ssh-agent -s)
+          # La clé est stockée en base64 dans le secret SSH_PRIVATE_KEY (identique au GitLab)
+          echo "${{ secrets.SSH_PRIVATE_KEY }}" | base64 -d | ssh-add -
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          ssh-keyscan -H "${{ secrets.SERVER_IP }}" >> ~/.ssh/known_hosts
+
+      - name: Deploy via SSH
+        run: |
+          ssh "${{ secrets.SERVER_USER }}@${{ secrets.SERVER_IP }}" "
+            cd ${{ secrets.DEPLOY_PATH }} &&
+            git pull origin main &&
+            echo '${{ secrets.REGISTRY_DEPLOY_TOKEN }}' | docker login 'ghcr.io' -u '${{ secrets.REGISTRY_DEPLOY_USER }}' --password-stdin &&
+            docker compose pull &&
+            docker compose up -d &&
+            docker image prune -f
+          "

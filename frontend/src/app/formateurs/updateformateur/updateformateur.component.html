@@ -1,0 +1,140 @@
+<div class="page-container">
+  <div class="page-header">
+    <h1>Modifier le formateur</h1>
+  </div>
+
+  <div class="card">
+    <form (ngSubmit)="onSubmit()" enctype="multipart/form-data" novalidate>
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="firstname">
+            Prénom <span class="required" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="text"
+            id="firstname"
+            [(ngModel)]="firstname"
+            name="firstname"
+            placeholder="Prénom"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="lastname">
+            Nom <span class="required" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="text"
+            id="lastname"
+            [(ngModel)]="lastname"
+            name="lastname"
+            placeholder="Nom de famille"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="type">
+            Type <span class="required" aria-hidden="true">*</span>
+          </label>
+          <select id="type" [(ngModel)]="type" name="type" required>
+            <option value="Interne">Interne</option>
+            <option value="Sous traitant">Sous-traitant</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="email">
+            Adresse e-mail <span class="required" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="email"
+            id="email"
+            [(ngModel)]="email"
+            name="email"
+            placeholder="exemple@domaine.fr"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">
+            Téléphone <span class="required" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="tel"
+            id="phone"
+            [(ngModel)]="phone"
+            name="phone"
+            placeholder="0X XX XX XX XX"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="sIRENSIRET">
+            SIREN / SIRET <span class="required" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="text"
+            id="sIRENSIRET"
+            [(ngModel)]="sIRENSIRET"
+            name="sIRENSIRET"
+            placeholder="Numéro SIREN ou SIRET"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="CV">CV (PDF)</label>
+          <input
+            type="file"
+            id="CV"
+            (change)="onFileChange($event, 'CV')"
+            name="CV"
+            accept="application/pdf"
+            aria-describedby="cv-hint">
+          <span id="cv-hint" class="field-hint">Fichier PDF uniquement</span>
+        </div>
+
+        <div class="form-group">
+          <label for="insurance">Attestation d'assurance (PDF)</label>
+          <input
+            type="file"
+            id="insurance"
+            (change)="onFileChange($event, 'insurance')"
+            name="insurance"
+            accept="application/pdf"
+            aria-describedby="insurance-hint">
+          <span id="insurance-hint" class="field-hint">Fichier PDF uniquement</span>
+        </div>
+
+        <div class="form-group form-full">
+          <label for="legalInfos">
+            Informations légales <span class="required" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="text"
+            id="legalInfos"
+            [(ngModel)]="legalInfos"
+            name="legalInfos"
+            placeholder="Informations légales"
+            required>
+        </div>
+
+        <div class="form-group form-full">
+          <label for="nda">NDA</label>
+          <input
+            type="text"
+            id="nda"
+            [(ngModel)]="nda"
+            name="nda"
+            placeholder="Clause de non-divulgation">
+        </div>
+
+      </div>
+
+      <div class="form-actions">
+        <input type="submit" value="Enregistrer les modifications">
+        <a routerLink="/formateurs" class="btn btn-ghost">Annuler</a>
+      </div>
+    </form>
+  </div>
+</div>

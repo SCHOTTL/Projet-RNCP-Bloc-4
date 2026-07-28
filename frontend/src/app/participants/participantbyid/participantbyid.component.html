@@ -1,0 +1,40 @@
+@if (participant) {
+  <div class="page-container">
+    <div class="page-header">
+      <h1>{{ participant.name }}</h1>
+    </div>
+
+    <div class="card">
+      <div class="detail-grid">
+        <div class="detail-field">
+          <span class="detail-label">Nom</span>
+          <span class="detail-value">{{ participant.name }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Adresse e-mail</span>
+          <span class="detail-value">{{ participant.email }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Poste</span>
+          <span class="detail-value">{{ participant.job }}</span>
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        <button
+          class="btn-danger"
+          (click)="onDelete(participant.id)"
+          [attr.aria-label]="'Supprimer le participant ' + participant.name">
+          Supprimer ce participant
+        </button>
+      </div>
+    </div>
+  </div>
+}
+
+@if (error) {
+  <div class="page-container">
+    <p class="not-found-message" role="alert">Ce participant n'existe pas.</p>
+    <a routerLink="/participants" class="btn btn-ghost">Retour à la liste</a>
+  </div>
+}

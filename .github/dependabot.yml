@@ -1,0 +1,33 @@
+version: 2
+
+updates:
+  # Dépendances npm (Angular / frontend)
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+
+  # Dépendances Composer (Symfony / backend)
+  - package-ecosystem: composer
+    directory: /backend
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+
+  # Images Docker (Dockerfile backend & frontend)
+  - package-ecosystem: docker
+    directory: /backend
+    schedule:
+      interval: daily
+
+  - package-ecosystem: docker
+    directory: /frontend
+    schedule:
+      interval: daily
+
+  # Actions GitHub utilisées dans les workflows
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily

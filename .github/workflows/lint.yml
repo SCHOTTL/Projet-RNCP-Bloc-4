@@ -1,0 +1,49 @@
+name: Lint
+
+on:
+  workflow_call:
+
+jobs:
+  lint_front_job:
+    name: Lint Frontend
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: cd frontend && npm ci
+
+      - name: Install Angular CLI
+        run: npm install -g @angular/cli
+
+      - name: Run ESLint
+        run: cd frontend && ng lint
+
+  lint_back_job:
+    name: Lint Backend
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_pgsql
+
+      - name: Create .env
+        run: |
+          printf 'APP_ENV=dev\nAPP_SECRET=%s\nDATABASE_URL=%s\nDEFAULT_URI=%s\n' \
+            "${APP_SECRET:-ci_placeholder_secret_32chars00}" \
+            "${DATABASE_URL:-postgresql://ci:ci@localhost:5432/ci?serverVersion=16}" \
+            "${DEFAULT_URI:-http://localhost}" > backend/.env
+
+      - name: Install Composer dependencies
+        run: cd backend && composer install --no-interaction --prefer-dist --optimize-autoloader
+
+      - name: Run PHPStan
+        run: cd backend && vendor/bin/phpstan analyse --memory-limit=512M

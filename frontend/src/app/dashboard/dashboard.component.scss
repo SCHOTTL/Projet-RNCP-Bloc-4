@@ -1,0 +1,55 @@
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: box-shadow 180ms ease;
+
+  &:hover {
+    box-shadow: var(--shadow-md);
+  }
+
+  .stat-label {
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-semibold);
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--c-text-2);
+  }
+
+  .stat-value {
+    font-size: var(--fs-4xl);
+    font-weight: var(--fw-bold);
+    color: var(--c-text);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .stat-link {
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-medium);
+    margin-top: auto;
+  }
+}
+
+#seancesChart {
+  width: 100%;
+  max-height: 380px;
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

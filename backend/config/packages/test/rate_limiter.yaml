@@ -1,0 +1,6 @@
+framework:
+    rate_limiter:
+        api_limiter:
+            policy: no_limit
+        login_limiter:
+            policy: no_limit

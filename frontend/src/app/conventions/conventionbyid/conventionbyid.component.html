@@ -1,0 +1,43 @@
+@if (convention) {
+  <div class="page-container">
+    <div class="page-header">
+      <h1>Convention — {{ convention.client_id.name }}</h1>
+    </div>
+
+    <div class="card">
+      <div class="detail-grid">
+        <div class="detail-field">
+          <span class="detail-label">Client</span>
+          <span class="detail-value">{{ convention.client_id.name }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Représentant</span>
+          <span class="detail-value">{{ convention.client_id.representative }}</span>
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        <a [href]="'http://127.0.0.1:8000/uploads/' + convention?.convention_file"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-outline"
+           aria-label="Télécharger la convention (PDF, nouvel onglet)">
+          Télécharger la convention
+        </a>
+        <button
+          class="btn-danger"
+          (click)="deleteConvention(convention.id)"
+          [attr.aria-label]="'Supprimer la convention de ' + convention.client_id.name">
+          Supprimer cette convention
+        </button>
+      </div>
+    </div>
+  </div>
+}
+
+@if (error) {
+  <div class="page-container">
+    <p class="not-found-message" role="alert">Cette convention n'existe pas.</p>
+    <a routerLink="/conventions" class="btn btn-ghost">Retour à la liste</a>
+  </div>
+}

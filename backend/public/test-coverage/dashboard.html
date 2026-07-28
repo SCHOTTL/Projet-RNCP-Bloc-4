@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for C:\Users\lilia\Desktop\projet_rncp\backend\src</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="_css/bootstrap.min.css?v=12.5.6" rel="stylesheet" type="text/css">
+  <link href="_css/billboard.min.css?v=12.5.6" rel="stylesheet" type="text/css">
+  <link href="_css/style.css?v=12.5.6" rel="stylesheet" type="text/css">
+  <link href="_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="index.html">C:\Users\lilia\Desktop\projet_rncp\backend\src</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classesCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Command/RegenerateConventionPdfsCommand.php.html#14">App\Command\RegenerateConventionPdfsCommand</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Command/RegenerateFormationPdfsCommand.php.html#14">App\Command\RegenerateFormationPdfsCommand</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controller/FichierController.php.html#14">App\Controller\FichierController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="DataFixtures/AppFixtures.php.html#17">App\DataFixtures\AppFixtures</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Service/VersioningService.php.html#7">App\Service\VersioningService</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Service/GoogleDriveService.php.html#9">App\Service\GoogleDriveService</a></td><td class="text-right">39%</td></tr>
+       <tr><td><a href="Repository/JwtBlocklistRepository.php.html#12">App\Repository\JwtBlocklistRepository</a></td><td class="text-right">62%</td></tr>
+       <tr><td><a href="Repository/UserRepository.php.html#15">App\Repository\UserRepository</a></td><td class="text-right">64%</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#21">App\Controller\FormateurController</a></td><td class="text-right">69%</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#22">App\Controller\SeanceController</a></td><td class="text-right">73%</td></tr>
+       <tr><td><a href="Controller/AuthController.php.html#10">App\Controller\AuthController</a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#22">App\Controller\ParticipantController</a></td><td class="text-right">79%</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#21">App\Controller\ClientController</a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#29">App\Controller\ConventionController</a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="Controller/DashboardController.php.html#18">App\Controller\DashboardController</a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#22">App\Controller\FormationController</a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#25">App\Controller\UserController</a></td><td class="text-right">86%</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#14">App\Entity\Formation</a></td><td class="text-right">89%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+         <th class="text-right">Complexity</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Controller/ConventionController.php.html#29">App\Controller\ConventionController</a></td><td class="text-right">84.4%</td><td class="text-right">60</td><td class="text-right">73</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#21">App\Controller\FormateurController</a></td><td class="text-right">69.3%</td><td class="text-right">36</td><td class="text-right">73</td></tr>
+       <tr><td><a href="Command/RegenerateConventionPdfsCommand.php.html#14">App\Command\RegenerateConventionPdfsCommand</a></td><td class="text-right">0.0%</td><td class="text-right">7</td><td class="text-right">56</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#22">App\Controller\SeanceController</a></td><td class="text-right">73.4%</td><td class="text-right">32</td><td class="text-right">51</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#14">App\Entity\Formation</a></td><td class="text-right">89.6%</td><td class="text-right">45</td><td class="text-right">47</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#21">App\Controller\ClientController</a></td><td class="text-right">81.0%</td><td class="text-right">37</td><td class="text-right">46</td></tr>
+       <tr><td><a href="Service/VersioningService.php.html#7">App\Service\VersioningService</a></td><td class="text-right">0.0%</td><td class="text-right">6</td><td class="text-right">42</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#22">App\Controller\ParticipantController</a></td><td class="text-right">79.2%</td><td class="text-right">30</td><td class="text-right">38</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#25">App\Controller\UserController</a></td><td class="text-right">86.3%</td><td class="text-right">34</td><td class="text-right">37</td></tr>
+       <tr><td><a href="Command/RegenerateFormationPdfsCommand.php.html#14">App\Command\RegenerateFormationPdfsCommand</a></td><td class="text-right">0.0%</td><td class="text-right">5</td><td class="text-right">30</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#22">App\Controller\FormationController</a></td><td class="text-right">86.0%</td><td class="text-right">27</td><td class="text-right">29</td></tr>
+       <tr><td><a href="Controller/FichierController.php.html#14">App\Controller\FichierController</a></td><td class="text-right">0.0%</td><td class="text-right">4</td><td class="text-right">20</td></tr>
+       <tr><td><a href="Service/GoogleDriveService.php.html#9">App\Service\GoogleDriveService</a></td><td class="text-right">39.6%</td><td class="text-right">7</td><td class="text-right">17</td></tr>
+       <tr><td><a href="Controller/DashboardController.php.html#18">App\Controller\DashboardController</a></td><td class="text-right">85.0%</td><td class="text-right">7</td><td class="text-right">7</td></tr>
+       <tr><td><a href="Repository/UserRepository.php.html#15">App\Repository\UserRepository</a></td><td class="text-right">64.3%</td><td class="text-right">5</td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controller/AuthController.php.html#10">App\Controller\AuthController</a></td><td class="text-right">75.0%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2 style="margin-top: 3rem;">Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodsCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Command/RegenerateConventionPdfsCommand.php.html#20"><abbr title="App\Command\RegenerateConventionPdfsCommand::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Command/RegenerateConventionPdfsCommand.php.html#29"><abbr title="App\Command\RegenerateConventionPdfsCommand::execute">execute</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Command/RegenerateFormationPdfsCommand.php.html#20"><abbr title="App\Command\RegenerateFormationPdfsCommand::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Command/RegenerateFormationPdfsCommand.php.html#29"><abbr title="App\Command\RegenerateFormationPdfsCommand::execute">execute</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controller/FichierController.php.html#16"><abbr title="App\Controller\FichierController::serve">serve</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="DataFixtures/AppFixtures.php.html#19"><abbr title="App\DataFixtures\AppFixtures::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="DataFixtures/AppFixtures.php.html#25"><abbr title="App\DataFixtures\AppFixtures::load">load</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#224"><abbr title="App\Entity\Formation::getParticipants">getParticipants</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#248"><abbr title="App\Entity\Formation::isStatus">isStatus</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#272"><abbr title="App\Entity\Formation::getRythm">getRythm</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#320"><abbr title="App\Entity\Formation::getMinParticipants">getMinParticipants</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#332"><abbr title="App\Entity\Formation::getContact">getContact</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#385"><abbr title="App\Entity\Formation::getCreatedAt">getCreatedAt</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Entity/Formation.php.html#390"><abbr title="App\Entity\Formation::getUpdatedAt">getUpdatedAt</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Repository/JwtBlocklistRepository.php.html#32"><abbr title="App\Repository\JwtBlocklistRepository::deleteExpired">deleteExpired</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Repository/UserRepository.php.html#25"><abbr title="App\Repository\UserRepository::upgradePassword">upgradePassword</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Service/GoogleDriveService.php.html#50"><abbr title="App\Service\GoogleDriveService::createConventionFolder">createConventionFolder</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Service/GoogleDriveService.php.html#70"><abbr title="App\Service\GoogleDriveService::uploadFile">uploadFile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Service/VersioningService.php.html#19"><abbr title="App\Service\VersioningService::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Service/VersioningService.php.html#31"><abbr title="App\Service\VersioningService::getVersion">getVersion</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#164"><abbr title="App\Controller\ConventionController::deleteConvention">deleteConvention</abbr></a></td><td class="text-right">54%</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#100"><abbr title="App\Controller\FormateurController::updateFormateur">updateFormateur</abbr></a></td><td class="text-right">57%</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#204"><abbr title="App\Controller\ConventionController::updateConvention">updateConvention</abbr></a></td><td class="text-right">60%</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#30"><abbr title="App\Controller\SeanceController::getSeances">getSeances</abbr></a></td><td class="text-right">60%</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#50"><abbr title="App\Controller\SeanceController::getSeanceById">getSeanceById</abbr></a></td><td class="text-right">62%</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#176"><abbr title="App\Controller\FormateurController::createFormateur">createFormateur</abbr></a></td><td class="text-right">68%</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#56"><abbr title="App\Controller\ClientController::getClientById">getClientById</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#65"><abbr title="App\Controller\ConventionController::getConventionById">getConventionById</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#58"><abbr title="App\Controller\FormationController::getFormationById">getFormationById</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#57"><abbr title="App\Controller\ParticipantController::getParticipantById">getParticipantById</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#90"><abbr title="App\Controller\SeanceController::updateSeance">updateSeance</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="Controller/AuthController.php.html#12"><abbr title="App\Controller\AuthController::me">me</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#77"><abbr title="App\Controller\ClientController::deleteClient">deleteClient</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#56"><abbr title="App\Controller\FormateurController::getFormateurById">getFormateurById</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#78"><abbr title="App\Controller\FormateurController::deleteFormateur">deleteFormateur</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#78"><abbr title="App\Controller\ParticipantController::deleteParticipant">deleteParticipant</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#68"><abbr title="App\Controller\SeanceController::deleteSeance">deleteSeance</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#191"><abbr title="App\Controller\UserController::deleteUser">deleteUser</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#214"><abbr title="App\Controller\UserController::updateUserRole">updateUserRole</abbr></a></td><td class="text-right">76%</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#156"><abbr title="App\Controller\ClientController::createClient">createClient</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#100"><abbr title="App\Controller\ParticipantController::updateParticipant">updateParticipant</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#143"><abbr title="App\Controller\ParticipantController::createParticipant">createParticipant</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#167"><abbr title="App\Controller\UserController::getAllUsers">getAllUsers</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#136"><abbr title="App\Controller\SeanceController::createSeance">createSeance</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="Service/GoogleDriveService.php.html#14"><abbr title="App\Service\GoogleDriveService::__construct">__construct</abbr></a></td><td class="text-right">82%</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#29"><abbr title="App\Controller\ClientController::getClients">getClients</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#38"><abbr title="App\Controller\ConventionController::getConventions">getConventions</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#31"><abbr title="App\Controller\FormationController::getFormations">getFormations</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#79"><abbr title="App\Controller\FormationController::deleteFormation">deleteFormation</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#30"><abbr title="App\Controller\ParticipantController::getParticipants">getParticipants</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="Controller/DashboardController.php.html#22"><abbr title="App\Controller\DashboardController::index">index</abbr></a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#28"><abbr title="App\Controller\FormateurController::getFormateurs">getFormateurs</abbr></a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#99"><abbr title="App\Controller\ClientController::editClient">editClient</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#113"><abbr title="App\Controller\UserController::resetPassword">resetPassword</abbr></a></td><td class="text-right">86%</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#110"><abbr title="App\Controller\FormationController::updateFormation">updateFormation</abbr></a></td><td class="text-right">88%</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#32"><abbr title="App\Controller\UserController::newUser">newUser</abbr></a></td><td class="text-right">88%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+         <th class="text-right">Complexity</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Command/RegenerateConventionPdfsCommand.php.html#29"><abbr title="App\Command\RegenerateConventionPdfsCommand::execute">execute</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">6</td><td class="text-right">42</td></tr>
+       <tr><td><a href="Command/RegenerateFormationPdfsCommand.php.html#29"><abbr title="App\Command\RegenerateFormationPdfsCommand::execute">execute</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">4</td><td class="text-right">20</td></tr>
+       <tr><td><a href="Controller/FichierController.php.html#16"><abbr title="App\Controller\FichierController::serve">serve</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">4</td><td class="text-right">20</td></tr>
+       <tr><td><a href="Service/VersioningService.php.html#31"><abbr title="App\Service\VersioningService::getVersion">getVersion</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">4</td><td class="text-right">20</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#164"><abbr title="App\Controller\ConventionController::deleteConvention">deleteConvention</abbr></a></td><td class="text-right">54.2%</td><td class="text-right">10</td><td class="text-right">19</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#99"><abbr title="App\Controller\ClientController::editClient">editClient</abbr></a></td><td class="text-right">85.2%</td><td class="text-right">17</td><td class="text-right">17</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#204"><abbr title="App\Controller\ConventionController::updateConvention">updateConvention</abbr></a></td><td class="text-right">60.0%</td><td class="text-right">10</td><td class="text-right">16</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#176"><abbr title="App\Controller\FormateurController::createFormateur">createFormateur</abbr></a></td><td class="text-right">68.8%</td><td class="text-right">12</td><td class="text-right">16</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#100"><abbr title="App\Controller\FormateurController::updateFormateur">updateFormateur</abbr></a></td><td class="text-right">57.1%</td><td class="text-right">9</td><td class="text-right">15</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#90"><abbr title="App\Controller\SeanceController::updateSeance">updateSeance</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">10</td><td class="text-right">12</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#100"><abbr title="App\Controller\ParticipantController::updateParticipant">updateParticipant</abbr></a></td><td class="text-right">80.0%</td><td class="text-right">10</td><td class="text-right">10</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#136"><abbr title="App\Controller\SeanceController::createSeance">createSeance</abbr></a></td><td class="text-right">80.8%</td><td class="text-right">10</td><td class="text-right">10</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#214"><abbr title="App\Controller\UserController::updateUserRole">updateUserRole</abbr></a></td><td class="text-right">76.2%</td><td class="text-right">8</td><td class="text-right">8</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#79"><abbr title="App\Controller\FormationController::deleteFormation">deleteFormation</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">7</td><td class="text-right">7</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#113"><abbr title="App\Controller\UserController::resetPassword">resetPassword</abbr></a></td><td class="text-right">86.4%</td><td class="text-right">7</td><td class="text-right">7</td></tr>
+       <tr><td><a href="Controller/DashboardController.php.html#22"><abbr title="App\Controller\DashboardController::index">index</abbr></a></td><td class="text-right">84.2%</td><td class="text-right">6</td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#110"><abbr title="App\Controller\FormationController::updateFormation">updateFormation</abbr></a></td><td class="text-right">88.2%</td><td class="text-right">6</td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#32"><abbr title="App\Controller\UserController::newUser">newUser</abbr></a></td><td class="text-right">88.9%</td><td class="text-right">6</td><td class="text-right">6</td></tr>
+       <tr><td><a href="Repository/UserRepository.php.html#25"><abbr title="App\Repository\UserRepository::upgradePassword">upgradePassword</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">2</td><td class="text-right">6</td></tr>
+       <tr><td><a href="Service/VersioningService.php.html#19"><abbr title="App\Service\VersioningService::__construct">__construct</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">2</td><td class="text-right">6</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#56"><abbr title="App\Controller\ClientController::getClientById">getClientById</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#77"><abbr title="App\Controller\ClientController::deleteClient">deleteClient</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#156"><abbr title="App\Controller\ClientController::createClient">createClient</abbr></a></td><td class="text-right">80.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#65"><abbr title="App\Controller\ConventionController::getConventionById">getConventionById</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#56"><abbr title="App\Controller\FormateurController::getFormateurById">getFormateurById</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#78"><abbr title="App\Controller\FormateurController::deleteFormateur">deleteFormateur</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#58"><abbr title="App\Controller\FormationController::getFormationById">getFormationById</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#57"><abbr title="App\Controller\ParticipantController::getParticipantById">getParticipantById</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#78"><abbr title="App\Controller\ParticipantController::deleteParticipant">deleteParticipant</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#143"><abbr title="App\Controller\ParticipantController::createParticipant">createParticipant</abbr></a></td><td class="text-right">80.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#68"><abbr title="App\Controller\SeanceController::deleteSeance">deleteSeance</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Service/GoogleDriveService.php.html#14"><abbr title="App\Service\GoogleDriveService::__construct">__construct</abbr></a></td><td class="text-right">82.6%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Controller/ClientController.php.html#29"><abbr title="App\Controller\ClientController::getClients">getClients</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="Controller/ConventionController.php.html#38"><abbr title="App\Controller\ConventionController::getConventions">getConventions</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="Controller/FormateurController.php.html#28"><abbr title="App\Controller\FormateurController::getFormateurs">getFormateurs</abbr></a></td><td class="text-right">84.2%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="Controller/FormationController.php.html#31"><abbr title="App\Controller\FormationController::getFormations">getFormations</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="Controller/ParticipantController.php.html#30"><abbr title="App\Controller\ParticipantController::getParticipants">getParticipants</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#191"><abbr title="App\Controller\UserController::deleteUser">deleteUser</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#30"><abbr title="App\Controller\SeanceController::getSeances">getSeances</abbr></a></td><td class="text-right">60.0%</td><td class="text-right">3</td><td class="text-right">3</td></tr>
+       <tr><td><a href="Controller/SeanceController.php.html#50"><abbr title="App\Controller\SeanceController::getSeanceById">getSeanceById</abbr></a></td><td class="text-right">62.5%</td><td class="text-right">3</td><td class="text-right">3</td></tr>
+       <tr><td><a href="Controller/AuthController.php.html#12"><abbr title="App\Controller\AuthController::me">me</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+       <tr><td><a href="Controller/UserController.php.html#167"><abbr title="App\Controller\UserController::getAllUsers">getAllUsers</abbr></a></td><td class="text-right">80.0%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 12.5.6</a> using <a href="https://www.php.net/" target="_top">PHP 8.3.3</a> and <a href="https://phpunit.de/">PHPUnit 12.5.24</a> at Fri Jul 17 7:24:01 UTC 2026.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="_js/billboard.pkgd.min.js?v=12.5.6" type="text/javascript"></script>
+  <script type="application/json" id="complexity_class">[[0,7,"Command\/RegenerateConventionPdfsCommand.php.html#14","App\\Command\\RegenerateConventionPdfsCommand","56"],[0,5,"Command\/RegenerateFormationPdfsCommand.php.html#14","App\\Command\\RegenerateFormationPdfsCommand","30"],[0,4,"Controller\/FichierController.php.html#14","App\\Controller\\FichierController","20"],[0,2,"DataFixtures\/AppFixtures.php.html#17","App\\DataFixtures\\AppFixtures","6"],[0,6,"Service\/VersioningService.php.html#7","App\\Service\\VersioningService","42"],[39.58333333333333,7,"Service\/GoogleDriveService.php.html#9","App\\Service\\GoogleDriveService","17.81"],[62.5,3,"Repository\/JwtBlocklistRepository.php.html#12","App\\Repository\\JwtBlocklistRepository","3.47"],[64.28571428571429,5,"Repository\/UserRepository.php.html#15","App\\Repository\\UserRepository","6.14"],[69.29133858267717,36,"Controller\/FormateurController.php.html#21","App\\Controller\\FormateurController","73.53"],[73.41772151898735,32,"Controller\/SeanceController.php.html#22","App\\Controller\\SeanceController","51.23"],[75,2,"Controller\/AuthController.php.html#10","App\\Controller\\AuthController","2.06"],[79.22077922077922,30,"Controller\/ParticipantController.php.html#22","App\\Controller\\ParticipantController","38.07"],[80.95238095238095,37,"Controller\/ClientController.php.html#21","App\\Controller\\ClientController","46.46"],[84.44444444444444,60,"Controller\/ConventionController.php.html#29","App\\Controller\\ConventionController","73.55"],[85,7,"Controller\/DashboardController.php.html#18","App\\Controller\\DashboardController","7.17"],[85.96491228070175,27,"Controller\/FormationController.php.html#22","App\\Controller\\FormationController","29.02"],[86.25954198473282,34,"Controller\/UserController.php.html#25","App\\Controller\\UserController","37.00"],[89.55223880597015,45,"Entity\/Formation.php.html#14","App\\Entity\\Formation","47.31"],[92.3076923076923,3,"EventListener\/SecurityHeadersListener.php.html#7","App\\EventListener\\SecurityHeadersListener","3.00"],[93.75,7,"EventListener\/RatelimiterListener.php.html#11","App\\EventListener\\RatelimiterListener","7.01"],[94.11764705882352,6,"Service\/PdfGeneratorService.php.html#12","App\\Service\\PdfGeneratorService","6.01"],[100,2,"Controller\/ErrorController.php.html#11","App\\Controller\\ErrorController","2"],[100,2,"Controller\/SentryController.php.html#10","App\\Controller\\SentryController","2"],[100,28,"Entity\/Client.php.html#14","App\\Entity\\Client","28"],[100,28,"Entity\/Convention.php.html#12","App\\Entity\\Convention","28"],[100,21,"Entity\/Formateur.php.html#11","App\\Entity\\Formateur","21"],[100,5,"Entity\/JwtBlocklist.php.html#8","App\\Entity\\JwtBlocklist","5"],[100,12,"Entity\/Participant.php.html#12","App\\Entity\\Participant","12"],[100,5,"Entity\/Seance.php.html#11","App\\Entity\\Seance","5"],[100,20,"Entity\/User.php.html#13","App\\Entity\\User","20"],[100,5,"EventListener\/JwtBlocklistChecker.php.html#9","App\\EventListener\\JwtBlocklistChecker","5"],[100,4,"EventListener\/JwtEventSubscriber.php.html#11","App\\EventListener\\JwtEventSubscriber","4"],[100,0,"Kernel.php.html#8","App\\Kernel","0"],[100,3,"Repository\/ClientRepository.php.html#12","App\\Repository\\ClientRepository","3"],[100,3,"Repository\/ConventionRepository.php.html#12","App\\Repository\\ConventionRepository","3"],[100,3,"Repository\/FormateurRepository.php.html#12","App\\Repository\\FormateurRepository","3"],[100,3,"Repository\/FormationRepository.php.html#12","App\\Repository\\FormationRepository","3"],[100,3,"Repository\/ParticipantRepository.php.html#12","App\\Repository\\ParticipantRepository","3"],[100,2,"Repository\/SeanceRepository.php.html#12","App\\Repository\\SeanceRepository","2"],[100,4,"Security\/AuthenticationSuccessHandler.php.html#11","App\\Security\\AuthenticationSuccessHandler","4"],[100,4,"Service\/SecurityLogger.php.html#7","App\\Service\\SecurityLogger","4"]]</script>
+  <script type="application/json" id="complexity_method">[[0,1,"Command\/RegenerateConventionPdfsCommand.php.html#20","App\\Command\\RegenerateConventionPdfsCommand::__construct","2"],[0,6,"Command\/RegenerateConventionPdfsCommand.php.html#29","App\\Command\\RegenerateConventionPdfsCommand::execute","42"],[0,1,"Command\/RegenerateFormationPdfsCommand.php.html#20","App\\Command\\RegenerateFormationPdfsCommand::__construct","2"],[0,4,"Command\/RegenerateFormationPdfsCommand.php.html#29","App\\Command\\RegenerateFormationPdfsCommand::execute","20"],[0,4,"Controller\/FichierController.php.html#16","App\\Controller\\FichierController::serve","20"],[0,1,"DataFixtures\/AppFixtures.php.html#19","App\\DataFixtures\\AppFixtures::__construct","2"],[0,1,"DataFixtures\/AppFixtures.php.html#25","App\\DataFixtures\\AppFixtures::load","2"],[0,1,"Entity\/Formation.php.html#224","App\\Entity\\Formation::getParticipants","2"],[0,1,"Entity\/Formation.php.html#248","App\\Entity\\Formation::isStatus","2"],[0,1,"Entity\/Formation.php.html#272","App\\Entity\\Formation::getRythm","2"],[0,1,"Entity\/Formation.php.html#320","App\\Entity\\Formation::getMinParticipants","2"],[0,1,"Entity\/Formation.php.html#332","App\\Entity\\Formation::getContact","2"],[0,1,"Entity\/Formation.php.html#385","App\\Entity\\Formation::getCreatedAt","2"],[0,1,"Entity\/Formation.php.html#390","App\\Entity\\Formation::getUpdatedAt","2"],[0,1,"Repository\/JwtBlocklistRepository.php.html#32","App\\Repository\\JwtBlocklistRepository::deleteExpired","2"],[0,2,"Repository\/UserRepository.php.html#25","App\\Repository\\UserRepository::upgradePassword","6"],[0,1,"Service\/GoogleDriveService.php.html#50","App\\Service\\GoogleDriveService::createConventionFolder","2"],[0,1,"Service\/GoogleDriveService.php.html#70","App\\Service\\GoogleDriveService::uploadFile","2"],[0,2,"Service\/VersioningService.php.html#19","App\\Service\\VersioningService::__construct","6"],[0,4,"Service\/VersioningService.php.html#31","App\\Service\\VersioningService::getVersion","20"],[54.166666666666664,10,"Controller\/ConventionController.php.html#164","App\\Controller\\ConventionController::deleteConvention","19.63"],[57.14285714285714,9,"Controller\/FormateurController.php.html#100","App\\Controller\\FormateurController::updateFormateur","15.38"],[60,10,"Controller\/ConventionController.php.html#204","App\\Controller\\ConventionController::updateConvention","16.40"],[60,3,"Controller\/SeanceController.php.html#30","App\\Controller\\SeanceController::getSeances","3.58"],[62.5,3,"Controller\/SeanceController.php.html#50","App\\Controller\\SeanceController::getSeanceById","3.47"],[68.75,12,"Controller\/FormateurController.php.html#176","App\\Controller\\FormateurController::createFormateur","16.39"],[72.72727272727273,5,"Controller\/ClientController.php.html#56","App\\Controller\\ClientController::getClientById","5.51"],[72.72727272727273,5,"Controller\/ConventionController.php.html#65","App\\Controller\\ConventionController::getConventionById","5.51"],[72.72727272727273,5,"Controller\/FormationController.php.html#58","App\\Controller\\FormationController::getFormationById","5.51"],[72.72727272727273,5,"Controller\/ParticipantController.php.html#57","App\\Controller\\ParticipantController::getParticipantById","5.51"],[72.72727272727273,10,"Controller\/SeanceController.php.html#90","App\\Controller\\SeanceController::updateSeance","12.03"],[75,2,"Controller\/AuthController.php.html#12","App\\Controller\\AuthController::me","2.06"],[75,5,"Controller\/ClientController.php.html#77","App\\Controller\\ClientController::deleteClient","5.39"],[75,5,"Controller\/FormateurController.php.html#56","App\\Controller\\FormateurController::getFormateurById","5.39"],[75,5,"Controller\/FormateurController.php.html#78","App\\Controller\\FormateurController::deleteFormateur","5.39"],[75,5,"Controller\/ParticipantController.php.html#78","App\\Controller\\ParticipantController::deleteParticipant","5.39"],[75,5,"Controller\/SeanceController.php.html#68","App\\Controller\\SeanceController::deleteSeance","5.39"],[75,4,"Controller\/UserController.php.html#191","App\\Controller\\UserController::deleteUser","4.25"],[76.19047619047619,8,"Controller\/UserController.php.html#214","App\\Controller\\UserController::updateUserRole","8.86"],[80,5,"Controller\/ClientController.php.html#156","App\\Controller\\ClientController::createClient","5.20"],[80,10,"Controller\/ParticipantController.php.html#100","App\\Controller\\ParticipantController::updateParticipant","10.80"],[80,5,"Controller\/ParticipantController.php.html#143","App\\Controller\\ParticipantController::createParticipant","5.20"],[80,2,"Controller\/UserController.php.html#167","App\\Controller\\UserController::getAllUsers","2.03"],[80.76923076923077,10,"Controller\/SeanceController.php.html#136","App\\Controller\\SeanceController::createSeance","10.71"],[82.6086956521739,5,"Service\/GoogleDriveService.php.html#14","App\\Service\\GoogleDriveService::__construct","5.13"],[83.33333333333334,4,"Controller\/ClientController.php.html#29","App\\Controller\\ClientController::getClients","4.07"],[83.33333333333334,4,"Controller\/ConventionController.php.html#38","App\\Controller\\ConventionController::getConventions","4.07"],[83.33333333333334,4,"Controller\/FormationController.php.html#31","App\\Controller\\FormationController::getFormations","4.07"],[83.33333333333334,7,"Controller\/FormationController.php.html#79","App\\Controller\\FormationController::deleteFormation","7.23"],[83.33333333333334,4,"Controller\/ParticipantController.php.html#30","App\\Controller\\ParticipantController::getParticipants","4.07"],[84.21052631578947,6,"Controller\/DashboardController.php.html#22","App\\Controller\\DashboardController::index","6.14"],[84.21052631578947,4,"Controller\/FormateurController.php.html#28","App\\Controller\\FormateurController::getFormateurs","4.06"],[85.18518518518519,17,"Controller\/ClientController.php.html#99","App\\Controller\\ClientController::editClient","17.94"],[86.36363636363636,7,"Controller\/UserController.php.html#113","App\\Controller\\UserController::resetPassword","7.12"],[88.23529411764706,6,"Controller\/FormationController.php.html#110","App\\Controller\\FormationController::updateFormation","6.06"],[88.88888888888889,6,"Controller\/UserController.php.html#32","App\\Controller\\UserController::newUser","6.05"],[90.625,4,"Controller\/FormationController.php.html#188","App\\Controller\\FormationController::createFormation","4.01"],[90.9090909090909,2,"Service\/PdfGeneratorService.php.html#19","App\\Service\\PdfGeneratorService::generateFormationFile","2.00"],[92.3076923076923,3,"EventListener\/SecurityHeadersListener.php.html#9","App\\EventListener\\SecurityHeadersListener::onKernelResponse","3.00"],[92.85714285714286,2,"Service\/PdfGeneratorService.php.html#38","App\\Service\\PdfGeneratorService::generateConventionFile","2.00"],[93.33333333333333,6,"EventListener\/RatelimiterListener.php.html#19","App\\EventListener\\RatelimiterListener::onKernelRequest","6.01"],[94.73684210526315,17,"Controller\/ConventionController.php.html#251","App\\Controller\\ConventionController::prepareConvention","17.04"],[100,1,"Controller\/ClientController.php.html#23","App\\Controller\\ClientController::__construct","1"],[100,1,"Controller\/ConventionController.php.html#31","App\\Controller\\ConventionController::__construct","1"],[100,10,"Controller\/ConventionController.php.html#86","App\\Controller\\ConventionController::createConvention","10"],[100,3,"Controller\/ConventionController.php.html#338","App\\Controller\\ConventionController::sendConventionEmail","3"],[100,1,"Controller\/DashboardController.php.html#20","App\\Controller\\DashboardController::__construct","1"],[100,2,"Controller\/ErrorController.php.html#13","App\\Controller\\ErrorController::show","2"],[100,1,"Controller\/FormateurController.php.html#23","App\\Controller\\FormateurController::__construct","1"],[100,1,"Controller\/FormationController.php.html#24","App\\Controller\\FormationController::__construct","1"],[100,1,"Controller\/ParticipantController.php.html#24","App\\Controller\\ParticipantController::__construct","1"],[100,1,"Controller\/SeanceController.php.html#24","App\\Controller\\SeanceController::__construct","1"],[100,1,"Controller\/SentryController.php.html#16","App\\Controller\\SentryController::__construct","1"],[100,1,"Controller\/SentryController.php.html#24","App\\Controller\\SentryController::testLog","1"],[100,1,"Controller\/UserController.php.html#27","App\\Controller\\UserController::__construct","1"],[100,6,"Controller\/UserController.php.html#269","App\\Controller\\UserController::logout","6"],[100,1,"Entity\/Client.php.html#91","App\\Entity\\Client::__construct","1"],[100,1,"Entity\/Client.php.html#96","App\\Entity\\Client::getId","1"],[100,1,"Entity\/Client.php.html#101","App\\Entity\\Client::getName","1"],[100,1,"Entity\/Client.php.html#106","App\\Entity\\Client::setName","1"],[100,1,"Entity\/Client.php.html#113","App\\Entity\\Client::getType","1"],[100,1,"Entity\/Client.php.html#118","App\\Entity\\Client::setType","1"],[100,1,"Entity\/Client.php.html#125","App\\Entity\\Client::getSIRENSIRET","1"],[100,1,"Entity\/Client.php.html#130","App\\Entity\\Client::setSIRENSIRET","1"],[100,1,"Entity\/Client.php.html#137","App\\Entity\\Client::getRepresentative","1"],[100,1,"Entity\/Client.php.html#142","App\\Entity\\Client::setRepresentative","1"],[100,1,"Entity\/Client.php.html#149","App\\Entity\\Client::getJob","1"],[100,1,"Entity\/Client.php.html#154","App\\Entity\\Client::setJob","1"],[100,1,"Entity\/Client.php.html#161","App\\Entity\\Client::getEmail","1"],[100,1,"Entity\/Client.php.html#166","App\\Entity\\Client::setEmail","1"],[100,1,"Entity\/Client.php.html#173","App\\Entity\\Client::getPhone","1"],[100,1,"Entity\/Client.php.html#178","App\\Entity\\Client::setPhone","1"],[100,1,"Entity\/Client.php.html#185","App\\Entity\\Client::getAddress","1"],[100,1,"Entity\/Client.php.html#190","App\\Entity\\Client::setAddress","1"],[100,1,"Entity\/Client.php.html#197","App\\Entity\\Client::getPostalCode","1"],[100,1,"Entity\/Client.php.html#202","App\\Entity\\Client::setPostalCode","1"],[100,1,"Entity\/Client.php.html#209","App\\Entity\\Client::getCity","1"],[100,1,"Entity\/Client.php.html#214","App\\Entity\\Client::setCity","1"],[100,1,"Entity\/Client.php.html#224","App\\Entity\\Client::getConventions","1"],[100,2,"Entity\/Client.php.html#229","App\\Entity\\Client::addConvention","2"],[100,3,"Entity\/Client.php.html#239","App\\Entity\\Client::removeConvention","3"],[100,1,"Entity\/Convention.php.html#74","App\\Entity\\Convention::__construct","1"],[100,1,"Entity\/Convention.php.html#82","App\\Entity\\Convention::onPreUpdate","1"],[100,1,"Entity\/Convention.php.html#88","App\\Entity\\Convention::getId","1"],[100,1,"Entity\/Convention.php.html#93","App\\Entity\\Convention::getClientId","1"],[100,1,"Entity\/Convention.php.html#98","App\\Entity\\Convention::setClientId","1"],[100,1,"Entity\/Convention.php.html#105","App\\Entity\\Convention::getTrainingProgramId","1"],[100,1,"Entity\/Convention.php.html#110","App\\Entity\\Convention::setTrainingProgramId","1"],[100,1,"Entity\/Convention.php.html#117","App\\Entity\\Convention::getRythm","1"],[100,1,"Entity\/Convention.php.html#122","App\\Entity\\Convention::setRythm","1"],[100,1,"Entity\/Convention.php.html#129","App\\Entity\\Convention::getParticpants","1"],[100,1,"Entity\/Convention.php.html#134","App\\Entity\\Convention::setParticpants","1"],[100,1,"Entity\/Convention.php.html#141","App\\Entity\\Convention::getSessions","1"],[100,1,"Entity\/Convention.php.html#146","App\\Entity\\Convention::setSessions","1"],[100,1,"Entity\/Convention.php.html#156","App\\Entity\\Convention::getParticipants","1"],[100,2,"Entity\/Convention.php.html#161","App\\Entity\\Convention::addParticipant","2"],[100,2,"Entity\/Convention.php.html#171","App\\Entity\\Convention::removeParticipant","2"],[100,1,"Entity\/Convention.php.html#183","App\\Entity\\Convention::getSeances","1"],[100,2,"Entity\/Convention.php.html#188","App\\Entity\\Convention::addSeance","2"],[100,3,"Entity\/Convention.php.html#198","App\\Entity\\Convention::removeSeance","3"],[100,1,"Entity\/Convention.php.html#209","App\\Entity\\Convention::getConventionFile","1"],[100,1,"Entity\/Convention.php.html#214","App\\Entity\\Convention::setConventionFile","1"],[100,1,"Entity\/Convention.php.html#221","App\\Entity\\Convention::getCreatedAt","1"],[100,1,"Entity\/Convention.php.html#226","App\\Entity\\Convention::getUpdatedAt","1"],[100,1,"Entity\/Formateur.php.html#78","App\\Entity\\Formateur::getId","1"],[100,1,"Entity\/Formateur.php.html#83","App\\Entity\\Formateur::getFirstname","1"],[100,1,"Entity\/Formateur.php.html#88","App\\Entity\\Formateur::setFirstname","1"],[100,1,"Entity\/Formateur.php.html#95","App\\Entity\\Formateur::getLastname","1"],[100,1,"Entity\/Formateur.php.html#100","App\\Entity\\Formateur::setLastname","1"],[100,1,"Entity\/Formateur.php.html#107","App\\Entity\\Formateur::getEmail","1"],[100,1,"Entity\/Formateur.php.html#112","App\\Entity\\Formateur::setEmail","1"],[100,1,"Entity\/Formateur.php.html#119","App\\Entity\\Formateur::getPhone","1"],[100,1,"Entity\/Formateur.php.html#124","App\\Entity\\Formateur::setPhone","1"],[100,1,"Entity\/Formateur.php.html#131","App\\Entity\\Formateur::getType","1"],[100,1,"Entity\/Formateur.php.html#136","App\\Entity\\Formateur::setType","1"],[100,1,"Entity\/Formateur.php.html#143","App\\Entity\\Formateur::getSIRENSIRET","1"],[100,1,"Entity\/Formateur.php.html#148","App\\Entity\\Formateur::setSIRENSIRET","1"],[100,1,"Entity\/Formateur.php.html#155","App\\Entity\\Formateur::getCV","1"],[100,1,"Entity\/Formateur.php.html#160","App\\Entity\\Formateur::setCV","1"],[100,1,"Entity\/Formateur.php.html#167","App\\Entity\\Formateur::getInsurance","1"],[100,1,"Entity\/Formateur.php.html#172","App\\Entity\\Formateur::setInsurance","1"],[100,1,"Entity\/Formateur.php.html#179","App\\Entity\\Formateur::getLegalInfos","1"],[100,1,"Entity\/Formateur.php.html#184","App\\Entity\\Formateur::setLegalInfos","1"],[100,1,"Entity\/Formateur.php.html#191","App\\Entity\\Formateur::getNda","1"],[100,1,"Entity\/Formateur.php.html#196","App\\Entity\\Formateur::setNda","1"],[100,1,"Entity\/Formation.php.html#134","App\\Entity\\Formation::__construct","1"],[100,1,"Entity\/Formation.php.html#141","App\\Entity\\Formation::onPreUpdate","1"],[100,1,"Entity\/Formation.php.html#147","App\\Entity\\Formation::getId","1"],[100,1,"Entity\/Formation.php.html#152","App\\Entity\\Formation::getName","1"],[100,1,"Entity\/Formation.php.html#157","App\\Entity\\Formation::setName","1"],[100,1,"Entity\/Formation.php.html#164","App\\Entity\\Formation::getGlobalObjective","1"],[100,1,"Entity\/Formation.php.html#169","App\\Entity\\Formation::setGlobalObjective","1"],[100,1,"Entity\/Formation.php.html#176","App\\Entity\\Formation::getEducationalObjective","1"],[100,1,"Entity\/Formation.php.html#181","App\\Entity\\Formation::setEducationalObjective","1"],[100,1,"Entity\/Formation.php.html#188","App\\Entity\\Formation::getProgram","1"],[100,1,"Entity\/Formation.php.html#193","App\\Entity\\Formation::setProgram","1"],[100,1,"Entity\/Formation.php.html#200","App\\Entity\\Formation::getDuration","1"],[100,1,"Entity\/Formation.php.html#205","App\\Entity\\Formation::setDuration","1"],[100,1,"Entity\/Formation.php.html#212","App\\Entity\\Formation::getPrerequisites","1"],[100,1,"Entity\/Formation.php.html#217","App\\Entity\\Formation::setPrerequisites","1"],[100,1,"Entity\/Formation.php.html#229","App\\Entity\\Formation::setParticipants","1"],[100,1,"Entity\/Formation.php.html#236","App\\Entity\\Formation::getTrainer","1"],[100,1,"Entity\/Formation.php.html#241","App\\Entity\\Formation::setTrainer","1"],[100,1,"Entity\/Formation.php.html#253","App\\Entity\\Formation::setStatus","1"],[100,1,"Entity\/Formation.php.html#260","App\\Entity\\Formation::getPublicVis\u00e9","1"],[100,1,"Entity\/Formation.php.html#265","App\\Entity\\Formation::setPublicVis\u00e9","1"],[100,1,"Entity\/Formation.php.html#277","App\\Entity\\Formation::setRythm","1"],[100,1,"Entity\/Formation.php.html#284","App\\Entity\\Formation::getPlace","1"],[100,1,"Entity\/Formation.php.html#289","App\\Entity\\Formation::setPlace","1"],[100,1,"Entity\/Formation.php.html#296","App\\Entity\\Formation::getPrice","1"],[100,1,"Entity\/Formation.php.html#301","App\\Entity\\Formation::setPrice","1"],[100,1,"Entity\/Formation.php.html#308","App\\Entity\\Formation::getHoraires","1"],[100,1,"Entity\/Formation.php.html#313","App\\Entity\\Formation::setHoraires","1"],[100,1,"Entity\/Formation.php.html#325","App\\Entity\\Formation::setMinParticipants","1"],[100,1,"Entity\/Formation.php.html#337","App\\Entity\\Formation::setContact","1"],[100,1,"Entity\/Formation.php.html#344","App\\Entity\\Formation::getTrainingProgramFile","1"],[100,1,"Entity\/Formation.php.html#349","App\\Entity\\Formation::setTrainingProgramFile","1"],[100,1,"Entity\/Formation.php.html#359","App\\Entity\\Formation::getConventions","1"],[100,2,"Entity\/Formation.php.html#364","App\\Entity\\Formation::addConvention","2"],[100,3,"Entity\/Formation.php.html#374","App\\Entity\\Formation::removeConvention","3"],[100,1,"Entity\/JwtBlocklist.php.html#23","App\\Entity\\JwtBlocklist::getId","1"],[100,1,"Entity\/JwtBlocklist.php.html#28","App\\Entity\\JwtBlocklist::getJti","1"],[100,1,"Entity\/JwtBlocklist.php.html#33","App\\Entity\\JwtBlocklist::setJti","1"],[100,1,"Entity\/JwtBlocklist.php.html#39","App\\Entity\\JwtBlocklist::getExpiresAt","1"],[100,1,"Entity\/JwtBlocklist.php.html#44","App\\Entity\\JwtBlocklist::setExpiresAt","1"],[100,1,"Entity\/Participant.php.html#46","App\\Entity\\Participant::__construct","1"],[100,1,"Entity\/Participant.php.html#51","App\\Entity\\Participant::getId","1"],[100,1,"Entity\/Participant.php.html#59","App\\Entity\\Participant::getConventionId","1"],[100,2,"Entity\/Participant.php.html#64","App\\Entity\\Participant::addConventionId","2"],[100,1,"Entity\/Participant.php.html#73","App\\Entity\\Participant::removeConventionId","1"],[100,1,"Entity\/Participant.php.html#80","App\\Entity\\Participant::getName","1"],[100,1,"Entity\/Participant.php.html#85","App\\Entity\\Participant::setName","1"],[100,1,"Entity\/Participant.php.html#92","App\\Entity\\Participant::getEmail","1"],[100,1,"Entity\/Participant.php.html#97","App\\Entity\\Participant::setEmail","1"],[100,1,"Entity\/Participant.php.html#104","App\\Entity\\Participant::getJob","1"],[100,1,"Entity\/Participant.php.html#109","App\\Entity\\Participant::setJob","1"],[100,1,"Entity\/Seance.php.html#30","App\\Entity\\Seance::getId","1"],[100,1,"Entity\/Seance.php.html#35","App\\Entity\\Seance::getContractId","1"],[100,1,"Entity\/Seance.php.html#40","App\\Entity\\Seance::setContractId","1"],[100,1,"Entity\/Seance.php.html#47","App\\Entity\\Seance::getDate","1"],[100,1,"Entity\/Seance.php.html#52","App\\Entity\\Seance::setDate","1"],[100,1,"Entity\/User.php.html#55","App\\Entity\\User::__construct","1"],[100,1,"Entity\/User.php.html#61","App\\Entity\\User::onPreUpdate","1"],[100,1,"Entity\/User.php.html#67","App\\Entity\\User::getId","1"],[100,1,"Entity\/User.php.html#72","App\\Entity\\User::getEmail","1"],[100,1,"Entity\/User.php.html#77","App\\Entity\\User::setEmail","1"],[100,2,"Entity\/User.php.html#89","App\\Entity\\User::getUserIdentifier","2"],[100,1,"Entity\/User.php.html#98","App\\Entity\\User::getRoles","1"],[100,1,"Entity\/User.php.html#106","App\\Entity\\User::setRoles","1"],[100,1,"Entity\/User.php.html#116","App\\Entity\\User::getPassword","1"],[100,1,"Entity\/User.php.html#121","App\\Entity\\User::setPassword","1"],[100,1,"Entity\/User.php.html#128","App\\Entity\\User::getResetToken","1"],[100,1,"Entity\/User.php.html#131","App\\Entity\\User::setResetToken","1"],[100,1,"Entity\/User.php.html#138","App\\Entity\\User::__serialize","1"],[100,1,"Entity\/User.php.html#146","App\\Entity\\User::eraseCredentials","1"],[100,1,"Entity\/User.php.html#151","App\\Entity\\User::getUsername","1"],[100,1,"Entity\/User.php.html#155","App\\Entity\\User::getResetTokenExpiresAt","1"],[100,1,"Entity\/User.php.html#160","App\\Entity\\User::setResetTokenExpiresAt","1"],[100,1,"Entity\/User.php.html#167","App\\Entity\\User::getCreatedAt","1"],[100,1,"Entity\/User.php.html#172","App\\Entity\\User::getUpdatedAt","1"],[100,1,"EventListener\/JwtBlocklistChecker.php.html#11","App\\EventListener\\JwtBlocklistChecker::__construct","1"],[100,1,"EventListener\/JwtBlocklistChecker.php.html#13","App\\EventListener\\JwtBlocklistChecker::getSubscribedEvents","1"],[100,3,"EventListener\/JwtBlocklistChecker.php.html#20","App\\EventListener\\JwtBlocklistChecker::onJwtDecoded","3"],[100,1,"EventListener\/JwtEventSubscriber.php.html#13","App\\EventListener\\JwtEventSubscriber::__construct","1"],[100,1,"EventListener\/JwtEventSubscriber.php.html#18","App\\EventListener\\JwtEventSubscriber::getSubscribedEvents","1"],[100,1,"EventListener\/JwtEventSubscriber.php.html#26","App\\EventListener\\JwtEventSubscriber::onJwtNotFound","1"],[100,1,"EventListener\/JwtEventSubscriber.php.html#35","App\\EventListener\\JwtEventSubscriber::onJwtInvalid","1"],[100,1,"EventListener\/RatelimiterListener.php.html#13","App\\EventListener\\RatelimiterListener::__construct","1"],[100,1,"Repository\/ClientRepository.php.html#14","App\\Repository\\ClientRepository::__construct","1"],[100,1,"Repository\/ClientRepository.php.html#44","App\\Repository\\ClientRepository::findAllWithPagination","1"],[100,1,"Repository\/ClientRepository.php.html#51","App\\Repository\\ClientRepository::countAll","1"],[100,1,"Repository\/ConventionRepository.php.html#14","App\\Repository\\ConventionRepository::__construct","1"],[100,1,"Repository\/ConventionRepository.php.html#44","App\\Repository\\ConventionRepository::findAllWithPagination","1"],[100,1,"Repository\/ConventionRepository.php.html#51","App\\Repository\\ConventionRepository::countAll","1"],[100,1,"Repository\/FormateurRepository.php.html#14","App\\Repository\\FormateurRepository::__construct","1"],[100,1,"Repository\/FormateurRepository.php.html#44","App\\Repository\\FormateurRepository::findAllWithPagination","1"],[100,1,"Repository\/FormateurRepository.php.html#51","App\\Repository\\FormateurRepository::countAll","1"],[100,1,"Repository\/FormationRepository.php.html#14","App\\Repository\\FormationRepository::__construct","1"],[100,1,"Repository\/FormationRepository.php.html#44","App\\Repository\\FormationRepository::findAllWithPagination","1"],[100,1,"Repository\/FormationRepository.php.html#51","App\\Repository\\FormationRepository::countAll","1"],[100,1,"Repository\/JwtBlocklistRepository.php.html#14","App\\Repository\\JwtBlocklistRepository::__construct","1"],[100,1,"Repository\/JwtBlocklistRepository.php.html#19","App\\Repository\\JwtBlocklistRepository::isBlocked","1"],[100,1,"Repository\/ParticipantRepository.php.html#14","App\\Repository\\ParticipantRepository::__construct","1"],[100,1,"Repository\/ParticipantRepository.php.html#44","App\\Repository\\ParticipantRepository::findAllWithPagination","1"],[100,1,"Repository\/ParticipantRepository.php.html#51","App\\Repository\\ParticipantRepository::countAll","1"],[100,1,"Repository\/SeanceRepository.php.html#14","App\\Repository\\SeanceRepository::__construct","1"],[100,1,"Repository\/SeanceRepository.php.html#44","App\\Repository\\SeanceRepository::findAllWithPagination","1"],[100,1,"Repository\/UserRepository.php.html#17","App\\Repository\\UserRepository::__construct","1"],[100,1,"Repository\/UserRepository.php.html#61","App\\Repository\\UserRepository::findAllWithPagination","1"],[100,1,"Repository\/UserRepository.php.html#68","App\\Repository\\UserRepository::countAll","1"],[100,1,"Security\/AuthenticationSuccessHandler.php.html#13","App\\Security\\AuthenticationSuccessHandler::__construct","1"],[100,1,"Security\/AuthenticationSuccessHandler.php.html#18","App\\Security\\AuthenticationSuccessHandler::getSubscribedEvents","1"],[100,1,"Security\/AuthenticationSuccessHandler.php.html#26","App\\Security\\AuthenticationSuccessHandler::onJwtCreated","1"],[100,1,"Security\/AuthenticationSuccessHandler.php.html#33","App\\Security\\AuthenticationSuccessHandler::onAuthenticationSuccess","1"],[100,1,"Service\/PdfGeneratorService.php.html#14","App\\Service\\PdfGeneratorService::__construct","1"],[100,1,"Service\/PdfGeneratorService.php.html#59","App\\Service\\PdfGeneratorService::renderPdf","1"],[100,1,"Service\/SecurityLogger.php.html#9","App\\Service\\SecurityLogger::__construct","1"],[100,1,"Service\/SecurityLogger.php.html#11","App\\Service\\SecurityLogger::logFailedLogin","1"],[100,1,"Service\/SecurityLogger.php.html#20","App\\Service\\SecurityLogger::logAccessDenied","1"],[100,1,"Service\/SecurityLogger.php.html#29","App\\Service\\SecurityLogger::logUnauthorizedAction","1"]]</script>
+  <script type="text/javascript" defer>
+  const barLabels = [
+    '0%',
+    '0-10%',
+    '10-20%',
+    '20-30%',
+    '30-40%',
+    '40-50%',
+    '50-60%',
+    '60-70%',
+    '70-80%',
+    '80-90%',
+    '90-100%',
+    '100%'
+  ];
+  const barConfig = (name, fullName, values) => ({
+    axis: {
+      x: {
+        type: "category",
+        categories: barLabels,
+      },
+      y: {
+        label: {
+          text: `#${name}`,
+          position: 'outer-top',
+        },
+      },
+    },
+    bindto: `#${name}CoverageDistribution`,
+    data: {
+      columns: [
+        [fullName].concat(values),
+      ],
+      colors: {
+        [fullName]: "rgba(69, 114, 167, 0.75)",
+      },
+      type: "bar",
+    },
+    bar: {
+      width: {
+        ratio: 0.9,
+      },
+    },
+    grid: {
+      focus: {
+        show: false,
+      },
+      x: {
+        show: true,
+      },
+      y: {
+        show: true,
+      },
+    },
+    legend: {
+      show: false,
+    },
+    tooltip: {
+      contents: function (data) {
+        return `<table class="bb-tooltip"><tbody>
+            <tr><th colspan="2">Coverage ${barLabels[data[0].x]}</th></tr>
+            <tr><td class="value">${data[0].value} ${name}</td></tr>
+          </tbody></table>`;
+      },
+      grouped: false,
+    },
+  });
+  bb.generate(
+    barConfig('classes', "Class Coverage", [5,0,0,0,1,0,0,3,3,6,3,20])
+  );
+  bb.generate(
+    barConfig('methods', "Method Coverage", [20,0,0,0,0,0,2,4,13,17,6,198])
+  );
+
+  const scatterConfig = (name, complexityData) => ({
+    axis: {
+      x: {
+        label: {
+          text: 'Code Coverage (in percent)',
+          position: 'outer-right',
+        },
+        tick: {
+          values: [0, 20, 40, 60, 80, 100],
+        },
+      },
+      y: {
+        label: {
+          text: 'Cyclomatic Complexity',
+          position: 'outer-top',
+        },
+        min: 0,
+        padding: {
+          bottom: 0,
+          top: 5,
+        },
+      },
+    },
+    bindto: `#${name}Complexity`,
+    data: {
+      columns: [
+        ["complexity_x"].concat(complexityData.map(d => d[0])),
+        ["complexity"].concat(complexityData.map(d => d[1])),
+      ],
+      onclick: function(data, element) {
+        window.location = complexityData[data.index][2];
+      },
+      type: "scatter",
+      xs: {
+        "complexity": "complexity_x",
+      },
+    },
+    grid: {
+      focus: {
+        show: true,
+        y: true,
+      },
+      x: {
+        show: true,
+      },
+      y: {
+        show: true,
+      },
+    },
+    legend: {
+      show: false,
+    },
+    tooltip: {
+      contents: function (data) {
+        const coverage = Math.round(data[0].x);
+        const complexity = data[0].value;
+        const targetName = complexityData[data[0].index][3];
+        const crap = complexityData[data[0].index][4];
+        return `<table class="bb-tooltip"><tbody>
+            <tr><th colspan="2">${targetName}</th></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Coverage</td><td class="name">${coverage}%</td></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Complexity</td><td class="value">${complexity}</td></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Crap</td><td class="value">${crap}</td></tr>
+          </tbody></table>`;
+      },
+      grouped: false,
+    },
+  });
+  const classComplexityData = JSON.parse(document.getElementById('complexity_class').textContent);
+  bb.generate(
+    scatterConfig("class", classComplexityData)
+  );
+  const methodComplexityData = JSON.parse(document.getElementById('complexity_method').textContent);
+  bb.generate(
+    scatterConfig("method", methodComplexityData),
+  );
+  </script>
+ </body>
+</html>

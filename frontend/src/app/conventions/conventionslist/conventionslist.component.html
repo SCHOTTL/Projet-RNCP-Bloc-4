@@ -1,0 +1,48 @@
+<div class="page-container">
+  <div class="page-header">
+    <h1>Conventions</h1>
+    <a routerLink="/conventions/new" class="btn">Créer une convention</a>
+  </div>
+
+  <div class="resource-list" role="list" aria-label="Liste des conventions">
+    @for (convention of conventions; track convention.id) {
+      <div class="list-item" role="listitem">
+        <div class="list-item-content">
+          <p class="list-item-title">
+            <a routerLink="/conventions/{{ convention.id }}">
+              {{ convention.client_id.name }}
+            </a>
+          </p>
+          <p class="list-item-subtitle">Formation : {{ convention.training_program_id.name }}</p>
+        </div>
+        <div class="list-item-actions">
+          <a routerLink="/conventions/{{ convention.id }}" class="btn btn-ghost btn-sm">Voir</a>
+          <button
+            class="btn-danger btn-sm"
+            (click)="deleteConvention(convention.id)"
+            [attr.aria-label]="'Supprimer la convention de ' + convention.client_id.name">
+            Supprimer
+          </button>
+        </div>
+      </div>
+    }
+  </div>
+
+  @if (totalPages > 1) {
+    <nav class="pagination" aria-label="Pagination">
+      <button class="btn btn-ghost btn-sm" (click)="goToPage(currentPage - 1)" [disabled]="currentPage === 1" aria-label="Page précédente">‹</button>
+      @for (p of pages; track p) {
+        <button
+          class="btn btn-sm"
+          [class.btn-ghost]="p !== currentPage"
+          [class.btn-active]="p === currentPage"
+          (click)="goToPage(p)"
+          [attr.aria-label]="'Page ' + p"
+          [attr.aria-current]="p === currentPage ? 'page' : null">
+          {{ p }}
+        </button>
+      }
+      <button class="btn btn-ghost btn-sm" (click)="goToPage(currentPage + 1)" [disabled]="currentPage === totalPages" aria-label="Page suivante">›</button>
+    </nav>
+  }
+</div>

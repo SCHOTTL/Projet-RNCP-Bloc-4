@@ -1,0 +1,50 @@
+name: Security
+
+on:
+  workflow_call:
+
+jobs:
+  # Equivalent du template Jobs/SAST.gitlab-ci.yml
+  sast_job:
+    name: CodeQL SAST
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        # PHP (Symfony) + TypeScript (Angular)
+        language: [php, javascript-typescript]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: ${{ matrix.language }}
+
+      - name: Autobuild
+        uses: github/codeql-action/autobuild@v3
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v3
+        with:
+          category: /language:${{ matrix.language }}
+
+  # Equivalent du composant to-be-continuous/gitleaks
+  gitleaks_job:
+    name: Gitleaks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Analyse l'historique complet pour détecter les secrets dans les anciens commits
+          fetch-depth: 0
+
+      - name: Run Gitleaks
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        # Le fichier .gitleaks.toml à la racine est automatiquement détecté

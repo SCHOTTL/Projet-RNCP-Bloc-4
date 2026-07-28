@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+    color: #1e293b;
+    background: #ffffff;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #2563eb;
+    padding: 24px 32px 20px;
+    color: #ffffff;
+  }
+  .header-label {
+    font-size: 8pt;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    opacity: 0.85;
+    margin-bottom: 6px;
+  }
+  .header-title {
+    font-size: 20pt;
+    font-weight: bold;
+    line-height: 1.2;
+  }
+  .header-meta {
+    margin-top: 10px;
+    font-size: 8.5pt;
+    opacity: 0.8;
+  }
+
+  /* ── Body wrapper ── */
+  .body { padding: 28px 32px 32px; }
+
+  /* ── Section ── */
+  .section {
+    margin-bottom: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .section-header {
+    background: #eff6ff;
+    padding: 7px 14px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .section-title {
+    font-size: 9pt;
+    font-weight: bold;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+  .section-body {
+    padding: 10px 14px;
+    background: #ffffff;
+    line-height: 1.6;
+    color: #374151;
+    font-size: 9.5pt;
+  }
+
+  /* ── Key-value grid ── */
+  .kv-grid { width: 100%; border-collapse: collapse; }
+  .kv-grid td {
+    padding: 6px 14px;
+    font-size: 9.5pt;
+    vertical-align: top;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  .kv-grid tr:last-child td { border-bottom: none; }
+  .kv-label { color: #64748b; font-weight: bold; width: 35%; white-space: nowrap; }
+  .kv-value { color: #1e293b; }
+
+  /* ── Footer ── */
+  .footer {
+    margin-top: 28px;
+    padding-top: 10px;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 7.5pt;
+    color: #94a3b8;
+  }
+  .footer-accent { color: #2563eb; font-weight: bold; }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="header-label">TMT — Document officiel</div>
+    <div class="header-title">{{ formation.name }}</div>
+    <div class="header-meta">Fiche de formation</div>
+  </div>
+
+  <div class="body">
+
+    <div class="section">
+      <div class="section-header"><div class="section-title">Objectif global</div></div>
+      <div class="section-body">{{ formation.globalObjective }}</div>
+    </div>
+
+    <div class="section">
+      <div class="section-header"><div class="section-title">Objectif pédagogique</div></div>
+      <div class="section-body">{{ formation.educationalObjective }}</div>
+    </div>
+
+    <div class="section">
+      <div class="section-header"><div class="section-title">Programme</div></div>
+      <div class="section-body">{{ formation.program }}</div>
+    </div>
+
+    <div class="section">
+      <div class="section-header"><div class="section-title">Informations clés</div></div>
+      <table class="kv-grid">
+        <tr>
+          <td class="kv-label">Durée</td>
+          <td class="kv-value">{{ formation.duration }} heures</td>
+        </tr>
+        <tr>
+          <td class="kv-label">Prérequis</td>
+          <td class="kv-value">{{ formation.prerequisites }}</td>
+        </tr>
+        <tr>
+          <td class="kv-label">Public visé</td>
+          <td class="kv-value">{{ formation.publicVisé }}</td>
+        </tr>
+        <tr>
+          <td class="kv-label">Tarif</td>
+          <td class="kv-value">{{ formation.price|number_format(2, ',', ' ') }} €</td>
+        </tr>
+        <tr>
+          <td class="kv-label">Formateur</td>
+          <td class="kv-value">{{ trainerName }}</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="footer">
+      Document généré par <span class="footer-accent">TMT</span> · {{ "now"|date("d/m/Y") }}
+    </div>
+
+  </div>
+</body>
+</html>

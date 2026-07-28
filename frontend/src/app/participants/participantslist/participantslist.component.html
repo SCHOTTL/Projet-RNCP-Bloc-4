@@ -1,0 +1,44 @@
+<div class="page-container">
+  <div class="page-header">
+    <h1>Participants</h1>
+  </div>
+
+  <div class="resource-list" role="list" aria-label="Liste des participants">
+    @for (participant of participants; track participant.id) {
+      <div class="list-item" role="listitem">
+        <div class="list-item-content">
+          <p class="list-item-title">
+            <a routerLink="/participants/{{ participant.id }}">{{ participant.name }}</a>
+          </p>
+        </div>
+        <div class="list-item-actions">
+          <a routerLink="/participants/{{ participant.id }}" class="btn btn-ghost btn-sm">Voir</a>
+          <button
+            class="btn-danger btn-sm"
+            (click)="onDelete(participant.id)"
+            [attr.aria-label]="'Supprimer le participant ' + participant.name">
+            Supprimer
+          </button>
+        </div>
+      </div>
+    }
+  </div>
+
+  @if (totalPages > 1) {
+    <nav class="pagination" aria-label="Pagination">
+      <button class="btn btn-ghost btn-sm" (click)="goToPage(currentPage - 1)" [disabled]="currentPage === 1" aria-label="Page précédente">‹</button>
+      @for (p of pages; track p) {
+        <button
+          class="btn btn-sm"
+          [class.btn-ghost]="p !== currentPage"
+          [class.btn-active]="p === currentPage"
+          (click)="goToPage(p)"
+          [attr.aria-label]="'Page ' + p"
+          [attr.aria-current]="p === currentPage ? 'page' : null">
+          {{ p }}
+        </button>
+      }
+      <button class="btn btn-ghost btn-sm" (click)="goToPage(currentPage + 1)" [disabled]="currentPage === totalPages" aria-label="Page suivante">›</button>
+    </nav>
+  }
+</div>

@@ -1,0 +1,84 @@
+<div class="page-container">
+  <div class="page-header">
+    <h1>Gestion des utilisateurs</h1>
+    <a routerLink="/users/new" class="btn">Créer un utilisateur</a>
+  </div>
+
+  <div class="card">
+    <table class="users-table" role="table" aria-label="Liste des utilisateurs">
+      <thead>
+        <tr>
+          <th scope="col">Adresse e-mail</th>
+          <th scope="col">Rôle</th>
+          <th scope="col">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (user of users; track user.id) {
+          <tr>
+            <td>{{ user.email }}</td>
+            <td>
+              <span class="badge"
+                [ngClass]="{
+                  'badge-danger':  user.roles.includes('ROLE_SUPER_ADMIN'),
+                  'badge-primary': user.roles.includes('ROLE_ADMIN'),
+                  'badge-neutral': !user.roles.includes('ROLE_ADMIN') && !user.roles.includes('ROLE_SUPER_ADMIN')
+                }">
+                {{ user.roles[0] }}
+              </span>
+            </td>
+            <td>
+              @if (!user.roles.includes('ROLE_SUPER_ADMIN')) {
+                <div class="user-actions">
+                  <button
+                    class="btn-danger btn-sm"
+                    (click)="deleteUser(user.id)"
+                    [attr.aria-label]="'Supprimer ' + user.email">
+                    Supprimer
+                  </button>
+                  @if (user.roles.includes('ROLE_ADMIN')) {
+                    <button
+                      class="btn-ghost btn-sm"
+                      (click)="demoteUser(user.id)"
+                      [attr.aria-label]="'Rétrograder ' + user.email + ' en formateur'">
+                      Rétrograder en formateur
+                    </button>
+                  } @else {
+                    <button
+                      class="btn-outline btn-sm"
+                      (click)="promoteUser(user.id)"
+                      [attr.aria-label]="'Promouvoir ' + user.email + ' en admin'">
+                      Promouvoir en admin
+                    </button>
+                  }
+                </div>
+              } @else {
+                <span class="badge badge-neutral" aria-label="Utilisateur non modifiable">
+                  Super admin — non modifiable
+                </span>
+              }
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  @if (totalPages > 1) {
+    <nav class="pagination" aria-label="Pagination">
+      <button class="btn btn-ghost btn-sm" (click)="goToPage(currentPage - 1)" [disabled]="currentPage === 1" aria-label="Page précédente">‹</button>
+      @for (p of pages; track p) {
+        <button
+          class="btn btn-sm"
+          [class.btn-ghost]="p !== currentPage"
+          [class.btn-active]="p === currentPage"
+          (click)="goToPage(p)"
+          [attr.aria-label]="'Page ' + p"
+          [attr.aria-current]="p === currentPage ? 'page' : null">
+          {{ p }}
+        </button>
+      }
+      <button class="btn btn-ghost btn-sm" (click)="goToPage(currentPage + 1)" [disabled]="currentPage === totalPages" aria-label="Page suivante">›</button>
+    </nav>
+  }
+</div>

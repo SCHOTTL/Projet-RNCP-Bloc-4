@@ -1,0 +1,108 @@
+name: Test
+
+on:
+  workflow_call:
+
+jobs:
+  test_back_job:
+    name: Test Backend
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: ci
+          POSTGRES_USER: ci
+          POSTGRES_PASSWORD: ci
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+        ports:
+          - 5432:5432
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_pgsql, xdebug
+
+      - name: Create .env
+        run: |
+          {
+            echo "APP_ENV=test"
+            echo "APP_SECRET=${APP_SECRET:-ci_placeholder_secret_32chars00}"
+            echo "DATABASE_URL=postgresql://ci:ci@localhost:5432/ci?serverVersion=16"
+            echo "DEFAULT_URI=${DEFAULT_URI:-http://localhost}"
+            echo 'JWT_SECRET_KEY=%kernel.project_dir%/config/jwt/private.pem'
+            echo 'JWT_PUBLIC_KEY=%kernel.project_dir%/config/jwt/public.pem'
+            echo "JWT_PASSPHRASE=ci_jwt_passphrase"
+            echo "MAILER_DSN=null://null"
+            echo "MAILER_FROM=no-reply@ci.localhost"
+            echo "RESET_PASSWORD_URL=http://localhost/reset-password"
+            echo "JWT_COOKIE_DOMAIN=localhost"
+          } > backend/.env
+
+      - name: Install Composer dependencies
+        run: cd backend && composer install
+
+      - name: Generate JWT keys
+        run: |
+          cd backend
+          mkdir -p config/jwt
+          openssl genpkey -algorithm RSA -aes256 -pass pass:ci_jwt_passphrase \
+            -out config/jwt/private.pem -pkeyopt rsa_keygen_bits:4096
+          openssl pkey -in config/jwt/private.pem -passin pass:ci_jwt_passphrase \
+            -out config/jwt/public.pem -pubout
+
+      - name: Prepare uploads directory
+        run: cd backend && mkdir -p public/uploads
+
+      - name: Run database migrations
+        run: |
+          cd backend
+          php bin/console doctrine:database:create --if-not-exists
+          php bin/console doctrine:migrations:migrate --no-interaction
+          php bin/console doctrine:fixtures:load --no-interaction
+
+      - name: Run tests with coverage
+        run: cd backend && composer test:coverage -- --coverage-html public/test-coverage
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-coverage
+          path: |
+            backend/public/test-coverage
+            backend/var/coverage.xml
+
+  test_front_job:
+    name: Test Frontend
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: cd frontend && npm ci
+
+      - name: Install Angular CLI
+        run: npm install -g @angular/cli
+
+      - name: Run tests with coverage
+        # ChromeHeadless est disponible nativement sur les runners ubuntu-latest
+        env:
+          CHROME_BIN: google-chrome
+        run: cd frontend && ng test --no-watch --code-coverage
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontend-coverage
+          path: frontend/coverage

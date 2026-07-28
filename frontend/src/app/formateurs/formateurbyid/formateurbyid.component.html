@@ -1,0 +1,81 @@
+@if (formateur) {
+  <div class="page-container">
+    <div class="page-header">
+      <h1>{{ formateur.firstname }} {{ formateur.lastname }}</h1>
+      <a [routerLink]="['/formateurs/update', formateur.id]" class="btn btn-outline">Modifier</a>
+    </div>
+
+    <div class="card">
+      <div class="detail-grid">
+        <div class="detail-field">
+          <span class="detail-label">Prénom</span>
+          <span class="detail-value">{{ formateur.firstname }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Nom</span>
+          <span class="detail-value">{{ formateur.lastname }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Type</span>
+          <span class="detail-value">
+            <span class="badge badge-neutral">{{ formateur.type }}</span>
+          </span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Adresse e-mail</span>
+          <span class="detail-value">{{ formateur.email }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Téléphone</span>
+          <span class="detail-value">{{ formateur.phone }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">SIREN / SIRET</span>
+          <span class="detail-value">{{ formateur.sIRENSIRET || '—' }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Infos légales</span>
+          <span class="detail-value">{{ formateur.legalInfos || '—' }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">NDA</span>
+          <span class="detail-value">{{ formateur.nda || '—' }}</span>
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        @if (formateur.CV) {
+          <a [href]="uploadsUrl + '/' + formateur.CV"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-outline"
+             aria-label="Télécharger le CV (PDF, nouvel onglet)">
+            Télécharger le CV
+          </a>
+        }
+        @if (formateur.insurance) {
+          <a [href]="uploadsUrl + '/' + formateur.insurance"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-outline"
+             aria-label="Télécharger l'attestation d'assurance (PDF, nouvel onglet)">
+            Télécharger l'attestation d'assurance
+          </a>
+        }
+        <button
+          class="btn-danger"
+          (click)="deleteFormateur(formateur.id)"
+          [attr.aria-label]="'Supprimer ' + formateur.firstname + ' ' + formateur.lastname">
+          Supprimer ce formateur
+        </button>
+      </div>
+    </div>
+  </div>
+}
+
+@if (error) {
+  <div class="page-container">
+    <p class="not-found-message" role="alert">Ce formateur n'existe pas.</p>
+    <a routerLink="/formateurs" class="btn btn-ghost">Retour à la liste</a>
+  </div>
+}

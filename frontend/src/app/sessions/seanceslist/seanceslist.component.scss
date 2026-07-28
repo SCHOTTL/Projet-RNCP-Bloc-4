@@ -1,0 +1,50 @@
+.calendar-wrapper {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+full-calendar {
+  width: 100%;
+  display: block;
+}
+
+:host ::ng-deep {
+  .fc-button {
+    background-color: var(--c-primary) !important;
+    border-color: var(--c-primary) !important;
+    font-family: var(--font) !important;
+    font-size: var(--fs-sm) !important;
+    font-weight: var(--fw-medium) !important;
+    border-radius: var(--r) !important;
+    transition: background 120ms ease !important;
+
+    &:hover {
+      background-color: var(--c-primary-dark) !important;
+      border-color: var(--c-primary-dark) !important;
+    }
+
+    &:focus {
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25) !important;
+    }
+  }
+
+  .fc-toolbar-title {
+    font-size: var(--fs-xl) !important;
+    font-weight: var(--fw-semibold) !important;
+    color: var(--c-text) !important;
+    font-family: var(--font) !important;
+  }
+
+  .fc-event {
+    border-radius: var(--r-sm) !important;
+    font-size: var(--fs-xs) !important;
+    font-weight: var(--fw-medium) !important;
+  }
+
+  .fc-day-today {
+    background: var(--c-primary-light) !important;
+  }
+}

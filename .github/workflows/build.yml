@@ -1,0 +1,101 @@
+name: Build
+
+on:
+  workflow_call:
+
+jobs:
+  audit_front_job:
+    name: Audit Frontend
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: cd frontend && npm ci
+
+      - name: Run npm audit
+        run: cd frontend && npm audit --audit-level=high --omit=dev
+
+  build_front_job:
+    name: Build Frontend
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: cd frontend && npm ci
+
+      - name: Install Angular CLI
+        run: npm install -g @angular/cli
+
+      - name: Build
+        run: cd frontend && ng build
+
+  build_back_job:
+    name: Build Backend
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_pgsql
+
+      - name: Create .env
+        run: |
+          printf 'APP_ENV=prod\nAPP_SECRET=%s\nDATABASE_URL=%s\nDEFAULT_URI=%s\n' \
+            "${APP_SECRET:-ci_placeholder_secret_32chars00}" \
+            "${DATABASE_URL:-postgresql://ci:ci@localhost:5432/ci?serverVersion=16}" \
+            "${DEFAULT_URI:-http://localhost}" > backend/.env
+
+      - name: Install Composer dependencies (production)
+        run: cd backend && composer install --no-dev --optimize-autoloader
+
+      - name: Composer audit
+        run: cd backend && composer audit --abandoned=ignore
+
+      - name: Warmup cache
+        run: cd backend && php bin/console cache:warmup --env=prod
+
+  docker_build_push_job:
+    name: Docker Build & Push
+    runs-on: ubuntu-latest
+    # Equivalent de : rules: if $CI_COMMIT_BRANCH == "main"
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push backend image
+        uses: docker/build-push-action@v6
+        with:
+          context: ./backend
+          push: true
+          tags: ghcr.io/${{ github.repository }}/backend:latest
+
+      - name: Build and push frontend image
+        uses: docker/build-push-action@v6
+        with:
+          context: ./frontend
+          push: true
+          tags: ghcr.io/${{ github.repository }}/frontend:latest

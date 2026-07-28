@@ -1,0 +1,110 @@
+@if (formation) {
+<div class="page-container">
+  <div class="page-header">
+    <h1>{{ formation.name }}</h1>
+    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+      <span class="badge" [ngClass]="formation.status ? 'badge-success' : 'badge-neutral'">
+        {{ formation.status ? 'Active' : 'Inactive' }}
+      </span>
+      @if (role !== 'ROLE_FORMATEUR') {
+        <a [routerLink]="['/formations/update', formation.id]" class="btn btn-outline">Modifier</a>
+      }
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>Informations générales</h2>
+    </div>
+    <div class="detail-grid">
+      <div class="detail-field">
+        <span class="detail-label">Objectif général</span>
+        <span class="detail-value">{{ formation.global_objective }}</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Durée</span>
+        <span class="detail-value">{{ formation.duration }} heures</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Rythme</span>
+        <span class="detail-value">
+          <span class="badge badge-primary">{{ formation.rythm }}</span>
+        </span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Horaires</span>
+        <span class="detail-value">{{ formation.horaires }}</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Lieu</span>
+        <span class="detail-value">{{ formation.place }}</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Prix</span>
+        <span class="detail-value">{{ formation.price }} €</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Public visé</span>
+        <span class="detail-value">{{ formation.publicVise }}</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Prérequis</span>
+        <span class="detail-value">{{ formation.prerequisites }}</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Participants min.</span>
+        <span class="detail-value">{{ formation.min_participants }}</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Participants max.</span>
+        <span class="detail-value">{{ formation.participants }}</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Contact</span>
+        <span class="detail-value">{{ formation.contact }}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h2>Contenu pédagogique</h2>
+    </div>
+    <div class="detail-grid" style="grid-template-columns: 1fr;">
+      <div class="detail-field">
+        <span class="detail-label">Objectifs pédagogiques</span>
+        <span class="detail-value">{{ formation.educational_objective }}</span>
+      </div>
+      <div class="detail-field">
+        <span class="detail-label">Programme</span>
+        <span class="detail-value" style="white-space: pre-wrap;">{{ formation.program }}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail-actions">
+    <a [href]="uploadsUrl + '/' + formation?.training_program_file"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-outline"
+       aria-label="Télécharger la fiche formation (PDF, nouvel onglet)">
+      Télécharger la fiche formation
+    </a>
+    @if (role !== 'ROLE_FORMATEUR') {
+      <button
+        class="btn-danger"
+        (click)="onDelete(formation.id)"
+        [attr.aria-label]="'Supprimer la formation ' + formation.name">
+        Supprimer cette formation
+      </button>
+    }
+  </div>
+</div>
+}
+
+@if (error) {
+  <div class="page-container">
+    <p class="not-found-message" role="alert">Cette formation n'existe pas.</p>
+    <a routerLink="/formations" class="btn btn-ghost">Retour à la liste</a>
+  </div>
+}

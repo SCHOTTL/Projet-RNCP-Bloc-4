@@ -1,0 +1,146 @@
+<div class="page-container">
+  <div class="page-header">
+    <h1>Créer une convention</h1>
+  </div>
+
+  <div class="card">
+    <form (ngSubmit)="onSubmit()" novalidate>
+
+      <!-- Sélections principales -->
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="client_id">
+            Client <span class="required" aria-hidden="true">*</span>
+          </label>
+          <select id="client_id" [(ngModel)]="client_id" name="client_id" required>
+            <option [value]="0" disabled>Sélectionner un client</option>
+            @for (client of clients; track client.id) {
+              <option [ngValue]="client.id">{{ client.name }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="training_program_id">
+            Formation <span class="required" aria-hidden="true">*</span>
+          </label>
+          <select id="training_program_id" [(ngModel)]="training_program_id" name="training_program_id" required>
+            <option [value]="0" disabled>Sélectionner une formation</option>
+            @for (formation of formations; track formation.id) {
+              <option [ngValue]="formation.id">{{ formation.name }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="rythm">
+            Rythme <span class="required" aria-hidden="true">*</span>
+          </label>
+          <select id="rythm" [(ngModel)]="rythm" name="rythm" required>
+            <option value="0" disabled>Sélectionner un rythme</option>
+            <option>continu</option>
+            <option>discontinu</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Participants -->
+      <div class="dynamic-section">
+        <div class="dynamic-section-header">
+          <h3>Participants</h3>
+          <button type="button" (click)="addParticipant()">
+            + Ajouter un participant
+          </button>
+        </div>
+
+        @for (participant of participants; track participant; let i = $index) {
+        <div class="dynamic-item participant-item"
+             role="group"
+             [attr.aria-label]="'Participant ' + (i + 1)">
+          <div class="dynamic-field-group">
+            <label [for]="'p-name-' + i">Nom</label>
+            <input
+              type="text"
+              [id]="'p-name-' + i"
+              [(ngModel)]="participant.name"
+              [name]="'name_' + i"
+              placeholder="Nom complet"
+              required>
+          </div>
+          <div class="dynamic-field-group">
+            <label [for]="'p-email-' + i">E-mail</label>
+            <input
+              type="email"
+              [id]="'p-email-' + i"
+              [(ngModel)]="participant.email"
+              [name]="'email_' + i"
+              placeholder="email@exemple.fr"
+              required>
+          </div>
+          <div class="dynamic-field-group">
+            <label [for]="'p-job-' + i">Poste</label>
+            <input
+              type="text"
+              [id]="'p-job-' + i"
+              [(ngModel)]="participant.job"
+              [name]="'job_' + i"
+              placeholder="Intitulé du poste"
+              required>
+          </div>
+          <button
+            type="button"
+            class="btn-danger btn-sm remove-btn"
+            (click)="removeParticipant(i)"
+            [attr.aria-label]="'Supprimer le participant ' + (i + 1)">
+            ✕
+          </button>
+        </div>
+        }
+      </div>
+
+      <!-- Dates des séances -->
+      <div class="dynamic-section">
+        <div class="dynamic-section-header">
+          <h3>Dates des séances</h3>
+          <button type="button" (click)="addDate()">
+            + Ajouter une date
+          </button>
+        </div>
+
+        @for (date of dates; track date; let i = $index) {
+          <div class="dynamic-item date-item">
+            <div class="dynamic-field-group">
+              <label [for]="'date-' + i">Date {{ i + 1 }}</label>
+              <input
+                type="date"
+                [id]="'date-' + i"
+                [(ngModel)]="dates[i]"
+                [name]="'date_' + i"
+                required>
+            </div>
+            <button
+              type="button"
+              class="btn-danger btn-sm remove-btn"
+              (click)="removeDate(i)"
+              [attr.aria-label]="'Supprimer la date ' + (i + 1)">
+              ✕
+            </button>
+          </div>
+        }
+      </div>
+
+      @if (errorMessage) {
+        <p class="error-message"
+           role="alert"
+           aria-live="assertive">
+          {{ errorMessage }}
+        </p>
+      }
+
+      <div class="form-actions">
+        <button type="submit">Créer la convention</button>
+        <a routerLink="/conventions" class="btn btn-ghost">Annuler</a>
+      </div>
+    </form>
+  </div>
+</div>

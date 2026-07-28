@@ -1,0 +1,67 @@
+<input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true">
+<label for="nav-toggle" class="menu-toggle" aria-label="Ouvrir le menu de navigation">
+  <span aria-hidden="true">&#9776;</span>
+</label>
+
+<nav class="sidebar" aria-label="Navigation principale">
+  <div class="sidebar-brand">
+    <a routerLink="/dashboard" class="brand-name">
+      <span>TMT</span>
+    </a>
+  </div>
+
+  <ul class="sidebar-links" role="list">
+    <li>
+      <a routerLink="/dashboard"
+         routerLinkActive="active"
+         [routerLinkActiveOptions]="{exact: true}"
+         aria-label="Tableau de bord">
+        Tableau de bord
+      </a>
+    </li>
+
+    <li class="sidebar-section" aria-hidden="true">Formations</li>
+    <li>
+      <a routerLink="/formations" routerLinkActive="active">Formations</a>
+    </li>
+    @if (role !== 'ROLE_FORMATEUR') {
+      <li>
+        <a routerLink="/formateurs" routerLinkActive="active">Formateurs</a>
+      </li>
+    }
+    <li>
+      <a routerLink="/seances" routerLinkActive="active">Séances</a>
+    </li>
+
+    @if (role !== 'ROLE_FORMATEUR') {
+      <li class="sidebar-section" aria-hidden="true">Clients</li>
+      <li>
+        <a routerLink="/clients" routerLinkActive="active">Clients</a>
+      </li>
+      <li>
+        <a routerLink="/conventions" routerLinkActive="active">Conventions</a>
+      </li>
+      <li>
+        <a routerLink="/participants" routerLinkActive="active">Participants</a>
+      </li>
+    }
+
+    @if (role === 'ROLE_SUPER_ADMIN') {
+      <li class="sidebar-section" aria-hidden="true">Administration</li>
+      <li>
+        <a routerLink="/users" routerLinkActive="active">Utilisateurs</a>
+      </li>
+    }
+    @if (role !== 'ROLE_FORMATEUR') {
+      <li>
+        <a href="http://localhost:8000/api/doc" target="_blank">Documentation API</a>
+      </li>
+    }
+  </ul>
+
+  <div class="sidebar-footer">
+    <button class="logout-btn" (click)="logout()" aria-label="Se déconnecter">
+      Se déconnecter
+    </button>
+  </div>
+</nav>

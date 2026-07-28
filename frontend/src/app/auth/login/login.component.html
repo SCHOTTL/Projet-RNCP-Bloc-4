@@ -1,0 +1,56 @@
+<div class="login-wrapper">
+  <div class="login-box">
+    <div class="login-logo">
+      <p class="logo-text"><span>TMT</span></p>
+      <p class="logo-subtitle">Connexion à votre espace</p>
+    </div>
+
+    <form (ngSubmit)="onSubmit()" novalidate>
+      <div class="form-group">
+        <label for="username">
+          Adresse e-mail
+          <span class="required" aria-hidden="true">*</span>
+        </label>
+        <input
+          type="email"
+          id="username"
+          [(ngModel)]="email"
+          name="email"
+          placeholder="exemple@domaine.fr"
+          required
+          autocomplete="email"
+          [attr.aria-describedby]="errorMessage ? 'login-error' : null"
+          [attr.aria-invalid]="errorMessage ? 'true' : null">
+      </div>
+
+      <div class="form-group">
+        <label for="password">
+          Mot de passe
+          <span class="required" aria-hidden="true">*</span>
+        </label>
+        <input
+          type="password"
+          id="password"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="••••••••"
+          required
+          autocomplete="current-password"
+          [attr.aria-describedby]="errorMessage ? 'login-error' : null">
+      </div>
+
+      @if (errorMessage) {
+        <p id="login-error"
+           class="error-message"
+           role="alert"
+           aria-live="assertive">
+          {{ errorMessage }}
+        </p>
+      }
+
+      <button type="submit" class="btn-lg btn-full btn-submit">
+        Se connecter
+      </button>
+    </form>
+  </div>
+</div>

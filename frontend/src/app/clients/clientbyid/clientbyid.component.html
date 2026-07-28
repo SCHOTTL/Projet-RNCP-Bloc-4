@@ -1,0 +1,63 @@
+@if (client) {
+  <div class="page-container">
+    <div class="page-header">
+      <h1>{{ client.name }}</h1>
+      <a routerLink="/clients/update/{{ client.id }}" class="btn btn-outline">Modifier</a>
+    </div>
+
+    <div class="card">
+      <div class="detail-grid">
+        <div class="detail-field">
+          <span class="detail-label">Nom</span>
+          <span class="detail-value">{{ client.name }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Type</span>
+          <span class="detail-value">
+            <span class="badge badge-neutral">{{ client.type }}</span>
+          </span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">SIREN / SIRET</span>
+          <span class="detail-value">{{ client.sIRENSIRET || '—' }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Représentant</span>
+          <span class="detail-value">{{ client.representative }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Profession</span>
+          <span class="detail-value">{{ client.job }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Adresse e-mail</span>
+          <span class="detail-value">{{ client.email }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Téléphone</span>
+          <span class="detail-value">{{ client.phone }}</span>
+        </div>
+        <div class="detail-field">
+          <span class="detail-label">Adresse</span>
+          <span class="detail-value">{{ client.address }}, {{ client.postalCode }} {{ client.city }}</span>
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        <button
+          class="btn-danger"
+          (click)="onDelete(client.id)"
+          [attr.aria-label]="'Supprimer le client ' + client.name">
+          Supprimer ce client
+        </button>
+      </div>
+    </div>
+  </div>
+}
+
+@if (error) {
+  <div class="page-container">
+    <p class="not-found-message" role="alert">Ce client n'existe pas.</p>
+    <a routerLink="/clients" class="btn btn-ghost">Retour à la liste</a>
+  </div>
+}

@@ -1,0 +1,35 @@
+:host {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--c-bg);
+}
+
+.error-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+
+  .error-code {
+    font-size: 6rem;
+    font-weight: var(--fw-bold);
+    color: var(--c-primary);
+    line-height: 1;
+    margin: 0 0 1rem;
+  }
+
+  h1 {
+    font-size: var(--fs-2xl);
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: var(--c-text-2);
+    font-size: var(--fs-lg);
+    margin-bottom: 1.5rem;
+  }
+}

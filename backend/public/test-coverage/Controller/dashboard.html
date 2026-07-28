@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for C:\Users\lilia\Desktop\projet_rncp\backend\src\Controller</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../_css/bootstrap.min.css?v=12.5.6" rel="stylesheet" type="text/css">
+  <link href="../_css/billboard.min.css?v=12.5.6" rel="stylesheet" type="text/css">
+  <link href="../_css/style.css?v=12.5.6" rel="stylesheet" type="text/css">
+  <link href="../_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="../index.html">C:\Users\lilia\Desktop\projet_rncp\backend\src</a></li>
+         <li class="breadcrumb-item"><a href="index.html">Controller</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classesCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="FichierController.php.html#14">App\Controller\FichierController</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="FormateurController.php.html#21">App\Controller\FormateurController</a></td><td class="text-right">69%</td></tr>
+       <tr><td><a href="SeanceController.php.html#22">App\Controller\SeanceController</a></td><td class="text-right">73%</td></tr>
+       <tr><td><a href="AuthController.php.html#10">App\Controller\AuthController</a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="ParticipantController.php.html#22">App\Controller\ParticipantController</a></td><td class="text-right">79%</td></tr>
+       <tr><td><a href="ClientController.php.html#21">App\Controller\ClientController</a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="ConventionController.php.html#29">App\Controller\ConventionController</a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="DashboardController.php.html#18">App\Controller\DashboardController</a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="FormationController.php.html#22">App\Controller\FormationController</a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="UserController.php.html#25">App\Controller\UserController</a></td><td class="text-right">86%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+         <th class="text-right">Complexity</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="ConventionController.php.html#29">App\Controller\ConventionController</a></td><td class="text-right">84.4%</td><td class="text-right">60</td><td class="text-right">73</td></tr>
+       <tr><td><a href="FormateurController.php.html#21">App\Controller\FormateurController</a></td><td class="text-right">69.3%</td><td class="text-right">36</td><td class="text-right">73</td></tr>
+       <tr><td><a href="SeanceController.php.html#22">App\Controller\SeanceController</a></td><td class="text-right">73.4%</td><td class="text-right">32</td><td class="text-right">51</td></tr>
+       <tr><td><a href="ClientController.php.html#21">App\Controller\ClientController</a></td><td class="text-right">81.0%</td><td class="text-right">37</td><td class="text-right">46</td></tr>
+       <tr><td><a href="ParticipantController.php.html#22">App\Controller\ParticipantController</a></td><td class="text-right">79.2%</td><td class="text-right">30</td><td class="text-right">38</td></tr>
+       <tr><td><a href="UserController.php.html#25">App\Controller\UserController</a></td><td class="text-right">86.3%</td><td class="text-right">34</td><td class="text-right">37</td></tr>
+       <tr><td><a href="FormationController.php.html#22">App\Controller\FormationController</a></td><td class="text-right">86.0%</td><td class="text-right">27</td><td class="text-right">29</td></tr>
+       <tr><td><a href="FichierController.php.html#14">App\Controller\FichierController</a></td><td class="text-right">0.0%</td><td class="text-right">4</td><td class="text-right">20</td></tr>
+       <tr><td><a href="DashboardController.php.html#18">App\Controller\DashboardController</a></td><td class="text-right">85.0%</td><td class="text-right">7</td><td class="text-right">7</td></tr>
+       <tr><td><a href="AuthController.php.html#10">App\Controller\AuthController</a></td><td class="text-right">75.0%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2 style="margin-top: 3rem;">Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodsCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="FichierController.php.html#16"><abbr title="App\Controller\FichierController::serve">serve</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="ConventionController.php.html#164"><abbr title="App\Controller\ConventionController::deleteConvention">deleteConvention</abbr></a></td><td class="text-right">54%</td></tr>
+       <tr><td><a href="FormateurController.php.html#100"><abbr title="App\Controller\FormateurController::updateFormateur">updateFormateur</abbr></a></td><td class="text-right">57%</td></tr>
+       <tr><td><a href="ConventionController.php.html#204"><abbr title="App\Controller\ConventionController::updateConvention">updateConvention</abbr></a></td><td class="text-right">60%</td></tr>
+       <tr><td><a href="SeanceController.php.html#30"><abbr title="App\Controller\SeanceController::getSeances">getSeances</abbr></a></td><td class="text-right">60%</td></tr>
+       <tr><td><a href="SeanceController.php.html#50"><abbr title="App\Controller\SeanceController::getSeanceById">getSeanceById</abbr></a></td><td class="text-right">62%</td></tr>
+       <tr><td><a href="FormateurController.php.html#176"><abbr title="App\Controller\FormateurController::createFormateur">createFormateur</abbr></a></td><td class="text-right">68%</td></tr>
+       <tr><td><a href="ClientController.php.html#56"><abbr title="App\Controller\ClientController::getClientById">getClientById</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="ConventionController.php.html#65"><abbr title="App\Controller\ConventionController::getConventionById">getConventionById</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="FormationController.php.html#58"><abbr title="App\Controller\FormationController::getFormationById">getFormationById</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="ParticipantController.php.html#57"><abbr title="App\Controller\ParticipantController::getParticipantById">getParticipantById</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="SeanceController.php.html#90"><abbr title="App\Controller\SeanceController::updateSeance">updateSeance</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="AuthController.php.html#12"><abbr title="App\Controller\AuthController::me">me</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="ClientController.php.html#77"><abbr title="App\Controller\ClientController::deleteClient">deleteClient</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="FormateurController.php.html#56"><abbr title="App\Controller\FormateurController::getFormateurById">getFormateurById</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="FormateurController.php.html#78"><abbr title="App\Controller\FormateurController::deleteFormateur">deleteFormateur</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="ParticipantController.php.html#78"><abbr title="App\Controller\ParticipantController::deleteParticipant">deleteParticipant</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="SeanceController.php.html#68"><abbr title="App\Controller\SeanceController::deleteSeance">deleteSeance</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="UserController.php.html#191"><abbr title="App\Controller\UserController::deleteUser">deleteUser</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="UserController.php.html#214"><abbr title="App\Controller\UserController::updateUserRole">updateUserRole</abbr></a></td><td class="text-right">76%</td></tr>
+       <tr><td><a href="ClientController.php.html#156"><abbr title="App\Controller\ClientController::createClient">createClient</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="ParticipantController.php.html#100"><abbr title="App\Controller\ParticipantController::updateParticipant">updateParticipant</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="ParticipantController.php.html#143"><abbr title="App\Controller\ParticipantController::createParticipant">createParticipant</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="UserController.php.html#167"><abbr title="App\Controller\UserController::getAllUsers">getAllUsers</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="SeanceController.php.html#136"><abbr title="App\Controller\SeanceController::createSeance">createSeance</abbr></a></td><td class="text-right">80%</td></tr>
+       <tr><td><a href="ClientController.php.html#29"><abbr title="App\Controller\ClientController::getClients">getClients</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="ConventionController.php.html#38"><abbr title="App\Controller\ConventionController::getConventions">getConventions</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="FormationController.php.html#31"><abbr title="App\Controller\FormationController::getFormations">getFormations</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="FormationController.php.html#79"><abbr title="App\Controller\FormationController::deleteFormation">deleteFormation</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="ParticipantController.php.html#30"><abbr title="App\Controller\ParticipantController::getParticipants">getParticipants</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="DashboardController.php.html#22"><abbr title="App\Controller\DashboardController::index">index</abbr></a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="FormateurController.php.html#28"><abbr title="App\Controller\FormateurController::getFormateurs">getFormateurs</abbr></a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="ClientController.php.html#99"><abbr title="App\Controller\ClientController::editClient">editClient</abbr></a></td><td class="text-right">85%</td></tr>
+       <tr><td><a href="UserController.php.html#113"><abbr title="App\Controller\UserController::resetPassword">resetPassword</abbr></a></td><td class="text-right">86%</td></tr>
+       <tr><td><a href="FormationController.php.html#110"><abbr title="App\Controller\FormationController::updateFormation">updateFormation</abbr></a></td><td class="text-right">88%</td></tr>
+       <tr><td><a href="UserController.php.html#32"><abbr title="App\Controller\UserController::newUser">newUser</abbr></a></td><td class="text-right">88%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+         <th class="text-right">Complexity</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="FichierController.php.html#16"><abbr title="App\Controller\FichierController::serve">serve</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">4</td><td class="text-right">20</td></tr>
+       <tr><td><a href="ConventionController.php.html#164"><abbr title="App\Controller\ConventionController::deleteConvention">deleteConvention</abbr></a></td><td class="text-right">54.2%</td><td class="text-right">10</td><td class="text-right">19</td></tr>
+       <tr><td><a href="ClientController.php.html#99"><abbr title="App\Controller\ClientController::editClient">editClient</abbr></a></td><td class="text-right">85.2%</td><td class="text-right">17</td><td class="text-right">17</td></tr>
+       <tr><td><a href="ConventionController.php.html#204"><abbr title="App\Controller\ConventionController::updateConvention">updateConvention</abbr></a></td><td class="text-right">60.0%</td><td class="text-right">10</td><td class="text-right">16</td></tr>
+       <tr><td><a href="FormateurController.php.html#176"><abbr title="App\Controller\FormateurController::createFormateur">createFormateur</abbr></a></td><td class="text-right">68.8%</td><td class="text-right">12</td><td class="text-right">16</td></tr>
+       <tr><td><a href="FormateurController.php.html#100"><abbr title="App\Controller\FormateurController::updateFormateur">updateFormateur</abbr></a></td><td class="text-right">57.1%</td><td class="text-right">9</td><td class="text-right">15</td></tr>
+       <tr><td><a href="SeanceController.php.html#90"><abbr title="App\Controller\SeanceController::updateSeance">updateSeance</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">10</td><td class="text-right">12</td></tr>
+       <tr><td><a href="ParticipantController.php.html#100"><abbr title="App\Controller\ParticipantController::updateParticipant">updateParticipant</abbr></a></td><td class="text-right">80.0%</td><td class="text-right">10</td><td class="text-right">10</td></tr>
+       <tr><td><a href="SeanceController.php.html#136"><abbr title="App\Controller\SeanceController::createSeance">createSeance</abbr></a></td><td class="text-right">80.8%</td><td class="text-right">10</td><td class="text-right">10</td></tr>
+       <tr><td><a href="UserController.php.html#214"><abbr title="App\Controller\UserController::updateUserRole">updateUserRole</abbr></a></td><td class="text-right">76.2%</td><td class="text-right">8</td><td class="text-right">8</td></tr>
+       <tr><td><a href="FormationController.php.html#79"><abbr title="App\Controller\FormationController::deleteFormation">deleteFormation</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">7</td><td class="text-right">7</td></tr>
+       <tr><td><a href="UserController.php.html#113"><abbr title="App\Controller\UserController::resetPassword">resetPassword</abbr></a></td><td class="text-right">86.4%</td><td class="text-right">7</td><td class="text-right">7</td></tr>
+       <tr><td><a href="DashboardController.php.html#22"><abbr title="App\Controller\DashboardController::index">index</abbr></a></td><td class="text-right">84.2%</td><td class="text-right">6</td><td class="text-right">6</td></tr>
+       <tr><td><a href="FormationController.php.html#110"><abbr title="App\Controller\FormationController::updateFormation">updateFormation</abbr></a></td><td class="text-right">88.2%</td><td class="text-right">6</td><td class="text-right">6</td></tr>
+       <tr><td><a href="UserController.php.html#32"><abbr title="App\Controller\UserController::newUser">newUser</abbr></a></td><td class="text-right">88.9%</td><td class="text-right">6</td><td class="text-right">6</td></tr>
+       <tr><td><a href="ClientController.php.html#56"><abbr title="App\Controller\ClientController::getClientById">getClientById</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="ClientController.php.html#77"><abbr title="App\Controller\ClientController::deleteClient">deleteClient</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="ClientController.php.html#156"><abbr title="App\Controller\ClientController::createClient">createClient</abbr></a></td><td class="text-right">80.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="ConventionController.php.html#65"><abbr title="App\Controller\ConventionController::getConventionById">getConventionById</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="FormateurController.php.html#56"><abbr title="App\Controller\FormateurController::getFormateurById">getFormateurById</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="FormateurController.php.html#78"><abbr title="App\Controller\FormateurController::deleteFormateur">deleteFormateur</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="FormationController.php.html#58"><abbr title="App\Controller\FormationController::getFormationById">getFormationById</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="ParticipantController.php.html#57"><abbr title="App\Controller\ParticipantController::getParticipantById">getParticipantById</abbr></a></td><td class="text-right">72.7%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="ParticipantController.php.html#78"><abbr title="App\Controller\ParticipantController::deleteParticipant">deleteParticipant</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="ParticipantController.php.html#143"><abbr title="App\Controller\ParticipantController::createParticipant">createParticipant</abbr></a></td><td class="text-right">80.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="SeanceController.php.html#68"><abbr title="App\Controller\SeanceController::deleteSeance">deleteSeance</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="ClientController.php.html#29"><abbr title="App\Controller\ClientController::getClients">getClients</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="ConventionController.php.html#38"><abbr title="App\Controller\ConventionController::getConventions">getConventions</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="FormateurController.php.html#28"><abbr title="App\Controller\FormateurController::getFormateurs">getFormateurs</abbr></a></td><td class="text-right">84.2%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="FormationController.php.html#31"><abbr title="App\Controller\FormationController::getFormations">getFormations</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="ParticipantController.php.html#30"><abbr title="App\Controller\ParticipantController::getParticipants">getParticipants</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="UserController.php.html#191"><abbr title="App\Controller\UserController::deleteUser">deleteUser</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">4</td><td class="text-right">4</td></tr>
+       <tr><td><a href="SeanceController.php.html#30"><abbr title="App\Controller\SeanceController::getSeances">getSeances</abbr></a></td><td class="text-right">60.0%</td><td class="text-right">3</td><td class="text-right">3</td></tr>
+       <tr><td><a href="SeanceController.php.html#50"><abbr title="App\Controller\SeanceController::getSeanceById">getSeanceById</abbr></a></td><td class="text-right">62.5%</td><td class="text-right">3</td><td class="text-right">3</td></tr>
+       <tr><td><a href="AuthController.php.html#12"><abbr title="App\Controller\AuthController::me">me</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+       <tr><td><a href="UserController.php.html#167"><abbr title="App\Controller\UserController::getAllUsers">getAllUsers</abbr></a></td><td class="text-right">80.0%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 12.5.6</a> using <a href="https://www.php.net/" target="_top">PHP 8.3.3</a> and <a href="https://phpunit.de/">PHPUnit 12.5.24</a> at Fri Jul 17 7:24:01 UTC 2026.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="../_js/billboard.pkgd.min.js?v=12.5.6" type="text/javascript"></script>
+  <script type="application/json" id="complexity_class">[[0,4,"FichierController.php.html#14","App\\Controller\\FichierController","20"],[69.29133858267717,36,"FormateurController.php.html#21","App\\Controller\\FormateurController","73.53"],[73.41772151898735,32,"SeanceController.php.html#22","App\\Controller\\SeanceController","51.23"],[75,2,"AuthController.php.html#10","App\\Controller\\AuthController","2.06"],[79.22077922077922,30,"ParticipantController.php.html#22","App\\Controller\\ParticipantController","38.07"],[80.95238095238095,37,"ClientController.php.html#21","App\\Controller\\ClientController","46.46"],[84.44444444444444,60,"ConventionController.php.html#29","App\\Controller\\ConventionController","73.55"],[85,7,"DashboardController.php.html#18","App\\Controller\\DashboardController","7.17"],[85.96491228070175,27,"FormationController.php.html#22","App\\Controller\\FormationController","29.02"],[86.25954198473282,34,"UserController.php.html#25","App\\Controller\\UserController","37.00"],[100,2,"ErrorController.php.html#11","App\\Controller\\ErrorController","2"],[100,2,"SentryController.php.html#10","App\\Controller\\SentryController","2"]]</script>
+  <script type="application/json" id="complexity_method">[[0,4,"FichierController.php.html#16","App\\Controller\\FichierController::serve","20"],[54.166666666666664,10,"ConventionController.php.html#164","App\\Controller\\ConventionController::deleteConvention","19.63"],[57.14285714285714,9,"FormateurController.php.html#100","App\\Controller\\FormateurController::updateFormateur","15.38"],[60,10,"ConventionController.php.html#204","App\\Controller\\ConventionController::updateConvention","16.40"],[60,3,"SeanceController.php.html#30","App\\Controller\\SeanceController::getSeances","3.58"],[62.5,3,"SeanceController.php.html#50","App\\Controller\\SeanceController::getSeanceById","3.47"],[68.75,12,"FormateurController.php.html#176","App\\Controller\\FormateurController::createFormateur","16.39"],[72.72727272727273,5,"ClientController.php.html#56","App\\Controller\\ClientController::getClientById","5.51"],[72.72727272727273,5,"ConventionController.php.html#65","App\\Controller\\ConventionController::getConventionById","5.51"],[72.72727272727273,5,"FormationController.php.html#58","App\\Controller\\FormationController::getFormationById","5.51"],[72.72727272727273,5,"ParticipantController.php.html#57","App\\Controller\\ParticipantController::getParticipantById","5.51"],[72.72727272727273,10,"SeanceController.php.html#90","App\\Controller\\SeanceController::updateSeance","12.03"],[75,2,"AuthController.php.html#12","App\\Controller\\AuthController::me","2.06"],[75,5,"ClientController.php.html#77","App\\Controller\\ClientController::deleteClient","5.39"],[75,5,"FormateurController.php.html#56","App\\Controller\\FormateurController::getFormateurById","5.39"],[75,5,"FormateurController.php.html#78","App\\Controller\\FormateurController::deleteFormateur","5.39"],[75,5,"ParticipantController.php.html#78","App\\Controller\\ParticipantController::deleteParticipant","5.39"],[75,5,"SeanceController.php.html#68","App\\Controller\\SeanceController::deleteSeance","5.39"],[75,4,"UserController.php.html#191","App\\Controller\\UserController::deleteUser","4.25"],[76.19047619047619,8,"UserController.php.html#214","App\\Controller\\UserController::updateUserRole","8.86"],[80,5,"ClientController.php.html#156","App\\Controller\\ClientController::createClient","5.20"],[80,10,"ParticipantController.php.html#100","App\\Controller\\ParticipantController::updateParticipant","10.80"],[80,5,"ParticipantController.php.html#143","App\\Controller\\ParticipantController::createParticipant","5.20"],[80,2,"UserController.php.html#167","App\\Controller\\UserController::getAllUsers","2.03"],[80.76923076923077,10,"SeanceController.php.html#136","App\\Controller\\SeanceController::createSeance","10.71"],[83.33333333333334,4,"ClientController.php.html#29","App\\Controller\\ClientController::getClients","4.07"],[83.33333333333334,4,"ConventionController.php.html#38","App\\Controller\\ConventionController::getConventions","4.07"],[83.33333333333334,4,"FormationController.php.html#31","App\\Controller\\FormationController::getFormations","4.07"],[83.33333333333334,7,"FormationController.php.html#79","App\\Controller\\FormationController::deleteFormation","7.23"],[83.33333333333334,4,"ParticipantController.php.html#30","App\\Controller\\ParticipantController::getParticipants","4.07"],[84.21052631578947,6,"DashboardController.php.html#22","App\\Controller\\DashboardController::index","6.14"],[84.21052631578947,4,"FormateurController.php.html#28","App\\Controller\\FormateurController::getFormateurs","4.06"],[85.18518518518519,17,"ClientController.php.html#99","App\\Controller\\ClientController::editClient","17.94"],[86.36363636363636,7,"UserController.php.html#113","App\\Controller\\UserController::resetPassword","7.12"],[88.23529411764706,6,"FormationController.php.html#110","App\\Controller\\FormationController::updateFormation","6.06"],[88.88888888888889,6,"UserController.php.html#32","App\\Controller\\UserController::newUser","6.05"],[90.625,4,"FormationController.php.html#188","App\\Controller\\FormationController::createFormation","4.01"],[94.73684210526315,17,"ConventionController.php.html#251","App\\Controller\\ConventionController::prepareConvention","17.04"],[100,1,"ClientController.php.html#23","App\\Controller\\ClientController::__construct","1"],[100,1,"ConventionController.php.html#31","App\\Controller\\ConventionController::__construct","1"],[100,10,"ConventionController.php.html#86","App\\Controller\\ConventionController::createConvention","10"],[100,3,"ConventionController.php.html#338","App\\Controller\\ConventionController::sendConventionEmail","3"],[100,1,"DashboardController.php.html#20","App\\Controller\\DashboardController::__construct","1"],[100,2,"ErrorController.php.html#13","App\\Controller\\ErrorController::show","2"],[100,1,"FormateurController.php.html#23","App\\Controller\\FormateurController::__construct","1"],[100,1,"FormationController.php.html#24","App\\Controller\\FormationController::__construct","1"],[100,1,"ParticipantController.php.html#24","App\\Controller\\ParticipantController::__construct","1"],[100,1,"SeanceController.php.html#24","App\\Controller\\SeanceController::__construct","1"],[100,1,"SentryController.php.html#16","App\\Controller\\SentryController::__construct","1"],[100,1,"SentryController.php.html#24","App\\Controller\\SentryController::testLog","1"],[100,1,"UserController.php.html#27","App\\Controller\\UserController::__construct","1"],[100,6,"UserController.php.html#269","App\\Controller\\UserController::logout","6"]]</script>
+  <script type="text/javascript" defer>
+  const barLabels = [
+    '0%',
+    '0-10%',
+    '10-20%',
+    '20-30%',
+    '30-40%',
+    '40-50%',
+    '50-60%',
+    '60-70%',
+    '70-80%',
+    '80-90%',
+    '90-100%',
+    '100%'
+  ];
+  const barConfig = (name, fullName, values) => ({
+    axis: {
+      x: {
+        type: "category",
+        categories: barLabels,
+      },
+      y: {
+        label: {
+          text: `#${name}`,
+          position: 'outer-top',
+        },
+      },
+    },
+    bindto: `#${name}CoverageDistribution`,
+    data: {
+      columns: [
+        [fullName].concat(values),
+      ],
+      colors: {
+        [fullName]: "rgba(69, 114, 167, 0.75)",
+      },
+      type: "bar",
+    },
+    bar: {
+      width: {
+        ratio: 0.9,
+      },
+    },
+    grid: {
+      focus: {
+        show: false,
+      },
+      x: {
+        show: true,
+      },
+      y: {
+        show: true,
+      },
+    },
+    legend: {
+      show: false,
+    },
+    tooltip: {
+      contents: function (data) {
+        return `<table class="bb-tooltip"><tbody>
+            <tr><th colspan="2">Coverage ${barLabels[data[0].x]}</th></tr>
+            <tr><td class="value">${data[0].value} ${name}</td></tr>
+          </tbody></table>`;
+      },
+      grouped: false,
+    },
+  });
+  bb.generate(
+    barConfig('classes', "Class Coverage", [1,0,0,0,0,0,0,1,3,5,0,2])
+  );
+  bb.generate(
+    barConfig('methods', "Method Coverage", [1,0,0,0,0,0,2,4,13,16,2,14])
+  );
+
+  const scatterConfig = (name, complexityData) => ({
+    axis: {
+      x: {
+        label: {
+          text: 'Code Coverage (in percent)',
+          position: 'outer-right',
+        },
+        tick: {
+          values: [0, 20, 40, 60, 80, 100],
+        },
+      },
+      y: {
+        label: {
+          text: 'Cyclomatic Complexity',
+          position: 'outer-top',
+        },
+        min: 0,
+        padding: {
+          bottom: 0,
+          top: 5,
+        },
+      },
+    },
+    bindto: `#${name}Complexity`,
+    data: {
+      columns: [
+        ["complexity_x"].concat(complexityData.map(d => d[0])),
+        ["complexity"].concat(complexityData.map(d => d[1])),
+      ],
+      onclick: function(data, element) {
+        window.location = complexityData[data.index][2];
+      },
+      type: "scatter",
+      xs: {
+        "complexity": "complexity_x",
+      },
+    },
+    grid: {
+      focus: {
+        show: true,
+        y: true,
+      },
+      x: {
+        show: true,
+      },
+      y: {
+        show: true,
+      },
+    },
+    legend: {
+      show: false,
+    },
+    tooltip: {
+      contents: function (data) {
+        const coverage = Math.round(data[0].x);
+        const complexity = data[0].value;
+        const targetName = complexityData[data[0].index][3];
+        const crap = complexityData[data[0].index][4];
+        return `<table class="bb-tooltip"><tbody>
+            <tr><th colspan="2">${targetName}</th></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Coverage</td><td class="name">${coverage}%</td></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Complexity</td><td class="value">${complexity}</td></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Crap</td><td class="value">${crap}</td></tr>
+          </tbody></table>`;
+      },
+      grouped: false,
+    },
+  });
+  const classComplexityData = JSON.parse(document.getElementById('complexity_class').textContent);
+  bb.generate(
+    scatterConfig("class", classComplexityData)
+  );
+  const methodComplexityData = JSON.parse(document.getElementById('complexity_method').textContent);
+  bb.generate(
+    scatterConfig("method", methodComplexityData),
+  );
+  </script>
+ </body>
+</html>
