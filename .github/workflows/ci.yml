@@ -10,10 +10,6 @@ jobs:
   security:
     uses: ./.github/workflows/security.yml
     secrets: inherit
-    permissions:
-      contents: read
-      security-events: write
-      actions: read
 
   lint:
     uses: ./.github/workflows/lint.yml

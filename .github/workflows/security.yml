@@ -47,4 +47,5 @@ jobs:
         uses: gitleaks/gitleaks-action@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        # Le fichier .gitleaks.toml à la racine est automatiquement détecté
+         # GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
+        #Le fichier .gitleaks.toml à la racine est automatiquement détecté
