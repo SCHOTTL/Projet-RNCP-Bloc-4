@@ -15,8 +15,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # PHP (Symfony) + TypeScript (Angular)
-        language: [php, javascript-typescript]
+        # PHP non inclus dans le bundle standard CodeQL — couvert par PHPStan dans lint.yml
+        language: [javascript-typescript]
     steps:
       - uses: actions/checkout@v4
 
